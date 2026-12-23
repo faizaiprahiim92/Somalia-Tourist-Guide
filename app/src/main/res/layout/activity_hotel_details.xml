@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_ivory"
+    tools:context=".ui.places.HotelDetailsActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/hotelDetailsScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:paddingBottom="92dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="270dp"
+                android:background="@color/surface_muted">
+
+                <ImageView
+                    android:id="@+id/ivHotelHero"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/cd_hotel_photo"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/bg_photo_placeholder" />
+
+                <LinearLayout
+                    android:id="@+id/heroPhotoPending"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:contentDescription="@string/hotel_photo_pending"
+                        android:src="@drawable/ic_cat_hotel"
+                        app:tint="@color/accent_gold_dark" />
+
+                    <TextView
+                        style="@style/TextAppearance.Somalia.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/hotel_photo_pending"
+                        android:textColor="@color/accent_gold_dark" />
+
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/btnBack"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="top|start"
+                    android:layout_margin="16dp"
+                    android:background="@drawable/bg_glass_circle"
+                    android:contentDescription="@string/cd_back"
+                    android:padding="11dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_chevron_left"
+                    app:tint="@color/primary_emerald_dark" />
+
+                <ImageButton
+                    android:id="@+id/btnHotelFavorite"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="16dp"
+                    android:background="@drawable/bg_glass_circle"
+                    android:contentDescription="@string/cd_favorite_save"
+                    android:padding="11dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_favorite"
+                    app:tint="@color/primary_emerald_dark" />
+
+            </FrameLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-28dp"
+                app:cardBackgroundColor="@color/surface_card_light"
+                app:cardCornerRadius="28dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="20dp"
+                    android:paddingTop="22dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="26dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/tvHotelStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_badge_sand"
+                            android:text="@string/status_needs_review"
+                            android:textColor="@color/accent_gold_dark"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            style="@style/TextAppearance.Somalia.Caption"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_weight="1"
+                            android:gravity="end"
+                            android:text="@string/hotel_directory_label" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvHotelName"
+                        style="@style/TextAppearance.Somalia.Display"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:textSize="30sp"
+                        tools:text="Jazeera Palace Hotel" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:contentDescription="@string/details_location"
+                            android:src="@drawable/ic_location"
+                            app:tint="@color/accent_ocean" />
+
+                        <TextView
+                            android:id="@+id/tvHotelLocation"
+                            style="@style/TextAppearance.Somalia.Body.Muted"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:layout_weight="1"
+                            tools:text="Mogadishu, Banaadir" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvHotelAddress"
+                        style="@style/TextAppearance.Somalia.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginStart="21dp"
+                        tools:text="Airport Road, Mogadishu" />
+
+                    <TextView
+                        android:id="@+id/tvHotelImageCredit"
+                        style="@style/TextAppearance.Somalia.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:visibility="gone"
+                        tools:text="Photo: Contributor, CC BY-SA 4.0"
+                        tools:visibility="visible" />
+
+                    <TextView
+                        style="@style/TextAppearance.Somalia.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:text="@string/hotel_about" />
+
+                    <TextView
+                        android:id="@+id/tvHotelDescription"
+                        style="@style/TextAppearance.Somalia.Body"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        tools:text="Hotel description" />
+
+                    <TextView
+                        style="@style/TextAppearance.Somalia.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:text="@string/hotel_facilities" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chipGroupFacilities"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        app:chipSpacingHorizontal="6dp"
+                        app:chipSpacingVertical="6dp"
+                        app:singleLine="false" />
+
+                    <TextView
+                        style="@style/TextAppearance.Somalia.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:text="@string/hotel_contact" />
+
+                    <com.google.android.material.card.MaterialCardView
+                        style="@style/Widget.Somalia.Card.Luxury"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="4dp">
+
+                            <LinearLayout
+                                android:id="@+id/rowPhone"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="?attr/selectableItemBackground"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal"
+                                android:padding="12dp">
+
+                                <ImageView
+                                    android:layout_width="20dp"
+                                    android:layout_height="20dp"
+                                    android:contentDescription="@string/hotel_call"
+                                    android:src="@drawable/ic_phone"
+                                    app:tint="@color/primary_emerald" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="12dp"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        style="@style/TextAppearance.Somalia.Caption"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:text="@string/hotel_call" />
+
+                                    <TextView
+                                        android:id="@+id/tvHotelPhone"
+                                        style="@style/TextAppearance.Somalia.Body"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:textStyle="bold"
+                                        tools:text="+252 611 111 222" />
+
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:layout_width="18dp"
+                                    android:layout_height="18dp"
+                                    android:contentDescription="@string/hotel_call"
+                                    android:src="@drawable/ic_chevron_right"
+                                    app:tint="@color/text_tertiary_light" />
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/rowEmail"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="?attr/selectableItemBackground"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal"
+                                android:padding="12dp">
+
+                                <ImageView
+                                    android:layout_width="20dp"
+                                    android:layout_height="20dp"
+                                    android:contentDescription="@string/hotel_email"
+                                    android:src="@drawable/ic_mail"
+                                    app:tint="@color/primary_emerald" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="12dp"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        style="@style/TextAppearance.Somalia.Caption"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:text="@string/hotel_email" />
+
+                                    <TextView
+                                        android:id="@+id/tvHotelEmail"
+                                        style="@style/TextAppearance.Somalia.Body"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:textStyle="bold"
+                                        tools:text="info@example.com" />
+
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:layout_width="18dp"
+                                    android:layout_height="18dp"
+                                    android:contentDescription="@string/hotel_email"
+                                    android:src="@drawable/ic_chevron_right"
+                                    app:tint="@color/text_tertiary_light" />
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/rowWebsite"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="?attr/selectableItemBackground"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal"
+                                android:padding="12dp">
+
+                                <ImageView
+                                    android:layout_width="20dp"
+                                    android:layout_height="20dp"
+                                    android:contentDescription="@string/hotel_website"
+                                    android:src="@drawable/ic_globe"
+                                    app:tint="@color/primary_emerald" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="12dp"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        style="@style/TextAppearance.Somalia.Caption"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:text="@string/hotel_website" />
+
+                                    <TextView
+                                        android:id="@+id/tvHotelWebsite"
+                                        style="@style/TextAppearance.Somalia.Body"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:ellipsize="end"
+                                        android:maxLines="1"
+                                        android:textStyle="bold"
+                                        tools:text="jazeerapalace.com" />
+
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:layout_width="18dp"
+                                    android:layout_height="18dp"
+                                    android:contentDescription="@string/hotel_website"
+                                    android:src="@drawable/ic_chevron_right"
+                                    app:tint="@color/text_tertiary_light" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        app:cardBackgroundColor="@color/surface_muted"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="0dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="top"
+                            android:orientation="horizontal"
+                            android:padding="14dp">
+
+                            <ImageView
+                                android:layout_width="19dp"
+                                android:layout_height="19dp"
+                                android:contentDescription="@string/hotel_verify_note"
+                                android:src="@drawable/ic_info"
+                                app:tint="@color/accent_gold_dark" />
+
+                            <TextView
+                                style="@style/TextAppearance.Somalia.Caption"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_weight="1"
+                                android:text="@string/hotel_verify_note"
+                                android:textColor="@color/text_secondary_light" />
+
+                        </LinearLayout>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <TextView
+                        android:id="@+id/tvHotelSource"
+                        style="@style/TextAppearance.Somalia.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:textColor="@color/accent_ocean" />
+
+                    <TextView
+                        android:id="@+id/tvHotelUpdated"
+                        style="@style/TextAppearance.Somalia.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textColor="@color/text_tertiary_light" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/surface_card_light"
+        android:elevation="12dp"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingTop="11dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="11dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOpenMap"
+            style="@style/Widget.Somalia.Button.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="@string/hotel_open_map"
+            android:textSize="13sp"
+            app:icon="@drawable/ic_map"
+            app:iconGravity="textStart"
+            app:iconSize="18dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCallHotel"
+            style="@style/Widget.Somalia.Button.Primary"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:text="@string/hotel_call"
+            android:textSize="13sp"
+            app:icon="@drawable/ic_phone"
+            app:iconGravity="textStart"
+            app:iconSize="18dp" />
+
+    </LinearLayout>
+
+</FrameLayout>

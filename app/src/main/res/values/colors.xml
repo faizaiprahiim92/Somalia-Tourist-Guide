@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_emerald">#0C4A47</color>
+    <color name="primary_emerald_dark">#07312F</color>
+    <color name="primary_emerald_light">#176B63</color>
+    <color name="primary_emerald_container">#DDEDE8</color>
+
+    <color name="accent_ocean">#1F6F8B</color>
+    <color name="accent_ocean_dark">#15566D</color>
+    <color name="accent_ocean_light">#E3EFF3</color>
+
+    <color name="accent_gold">#B8955A</color>
+    <color name="accent_gold_dark">#947541</color>
+    <color name="accent_gold_light">#F3EAD9</color>
+    <color name="accent_gold_muted">#CDB58B</color>
+
+    <color name="background_ivory">#FAF8F3</color>
+    <color name="surface_sand">#EFE7D8</color>
+    <color name="surface_sand_light">#F6F1E7</color>
+    <color name="surface_card_light">#FFFFFF</color>
+
+    <color name="background_charcoal_dark">#0F1A1C</color>
+    <color name="surface_charcoal_dark">#162527</color>
+    <color name="surface_card_dark">#1B2D2F</color>
+    <color name="primary_emerald_dark_mode">#6FC2B4</color>
+
+    <color name="text_primary_light">#1F2A30</color>
+    <color name="text_secondary_light">#5E6B72</color>
+    <color name="text_tertiary_light">#8A9498</color>
+
+    <color name="text_primary_dark">#F8F6F0</color>
+    <color name="text_secondary_dark">#B9C5C4</color>
+    <color name="text_tertiary_dark">#889795</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="scrim_gradient_bottom">#B3000000</color>
+
+    <color name="status_verified">#1F8A70</color>
+    <color name="status_verified_bg">#E2F2EC</color>
+    <color name="status_needs_review">#A9782B</color>
+    <color name="status_needs_review_bg">#F7EEDC</color>
+    <color name="status_unavailable">#68747A</color>
+    <color name="status_unavailable_bg">#EEF1F2</color>
+    <color name="status_safety_warning">#B54A45</color>
+    <color name="status_safety_warning_bg">#F8E7E5</color>
+
+    <color name="accent_emerald">#0C4A47</color>
+    <color name="emerald_deep">#07312F</color>
+    <color name="emerald_mid">#176B63</color>
+    <color name="gold_soft">#E7D8BC</color>
+    <color name="gold_bright">#D9BE8A</color>
+    <color name="surface_muted">#F4F0E7</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="divider_soft">#E6E0D4</color>
+    <color name="shimmer_base">#EDE7DC</color>
+    <color name="shimmer_highlight">#F8F5EE</color>
+    <color name="glass_white">#33FFFFFF</color>
+    <color name="glass_dark">#66000000</color>
+    <color name="on_dark_primary">#FFFDF8</color>
+    <color name="on_dark_secondary">#D4E1DD</color>
+    <color name="nav_unselected">#7C8A8D</color>
+    <color name="overlay_emerald">#CC07312F</color>
+    <color name="gold_gradient_start">#E7D8BC</color>
+    <color name="gold_gradient_end">#CDB58B</color>
+    <color name="teal_tint_soft">#EAF4F1</color>
+    <color name="ocean_tint_soft">#E3EFF3</color>
+    <color name="scrim_strong">#990A1416</color>
+</resources>

@@ -1,0 +1,449 @@
+{
+  "version": "2026-11-14",
+  "source": "Harmonised from the 18 pre-1991 Somali administrative regions and commonly referenced UN OCHA district lists",
+  "note": "Administrative boundaries and district classifications vary between sources and authorities. This dataset is configurable and is not an authoritative boundary definition. Records marked NEEDS_REVIEW require field verification.",
+  "regions": [
+    {
+      "id": "awdal",
+      "nameEn": "Awdal",
+      "nameSo": "Awdal",
+      "nameAr": "أودال",
+      "capitalId": "borama",
+      "cities": [
+        {"id": "borama", "nameEn": "Borama", "nameSo": "Boorama", "nameAr": "بوراما", "type": "CAPITAL", "latitude": 9.936, "longitude": 43.183, "districts": [
+          {"id": "borama-borama", "nameEn": "Borama", "nameSo": "Boorama", "nameAr": "بوراما", "latitude": 9.936, "longitude": 43.183}
+        ]},
+        {"id": "baki", "nameEn": "Baki", "nameSo": "Baki", "nameAr": "باكي", "type": "TOWN", "latitude": 10.033, "longitude": 43.267, "districts": [
+          {"id": "baki-baki", "nameEn": "Baki", "nameSo": "Baki", "nameAr": "باكي", "latitude": 10.033, "longitude": 43.267}
+        ]},
+        {"id": "lughaya", "nameEn": "Lughaya", "nameSo": "Lughaya", "nameAr": "لغاية", "type": "COASTAL", "latitude": 10.683, "longitude": 43.933, "districts": [
+          {"id": "lughaya-lughaya", "nameEn": "Lughaya", "nameSo": "Lughaya", "nameAr": "لغاية", "latitude": 10.683, "longitude": 43.933}
+        ]},
+        {"id": "zeila", "nameEn": "Zeila", "nameSo": "Seylac", "nameAr": "زيلع", "type": "COASTAL", "latitude": 11.354, "longitude": 43.473, "districts": [
+          {"id": "zeila-zeila", "nameEn": "Zeila", "nameSo": "Seylac", "nameAr": "زيلع", "latitude": 11.354, "longitude": 43.473}
+        ]}
+      ]
+    },
+    {
+      "id": "bakool",
+      "nameEn": "Bakool",
+      "nameSo": "Bakool",
+      "nameAr": "باكول",
+      "capitalId": "xuddur",
+      "cities": [
+        {"id": "xuddur", "nameEn": "Xuddur", "nameSo": "Xuddur", "nameAr": "حودور", "type": "CAPITAL", "latitude": 4.120, "longitude": 43.888, "districts": [
+          {"id": "xuddur-xuddur", "nameEn": "Xuddur", "nameSo": "Xuddur", "nameAr": "حودور", "latitude": 4.120, "longitude": 43.888}
+        ]},
+        {"id": "wajid", "nameEn": "Wajid", "nameSo": "Waajid", "nameAr": "واجد", "type": "TOWN", "latitude": 3.817, "longitude": 43.250, "districts": [
+          {"id": "wajid-wajid", "nameEn": "Wajid", "nameSo": "Waajid", "nameAr": "واجد", "latitude": 3.817, "longitude": 43.250}
+        ]},
+        {"id": "tiyeglow", "nameEn": "Tiyeglow", "nameSo": "Tiyeegloow", "nameAr": "تيغلو", "type": "TOWN", "latitude": 4.017, "longitude": 44.500, "districts": [
+          {"id": "tiyeglow-tiyeglow", "nameEn": "Tiyeglow", "nameSo": "Tiyeegloow", "nameAr": "تيغلو", "latitude": 4.017, "longitude": 44.500}
+        ]},
+        {"id": "el-barde", "nameEn": "El Barde", "nameSo": "Ceel Barde", "nameAr": "الباردي", "type": "TOWN", "latitude": 4.283, "longitude": 43.650, "districts": [
+          {"id": "el-barde-el-barde", "nameEn": "El Barde", "nameSo": "Ceel Barde", "nameAr": "الباردي", "latitude": 4.283, "longitude": 43.650}
+        ]},
+        {"id": "rab-dhuure", "nameEn": "Rab Dhuure", "nameSo": "Rab Dhuure", "nameAr": "راب دوره", "type": "TOWN", "latitude": 3.900, "longitude": 43.517, "districts": [
+          {"id": "rab-dhuure-rab-dhuure", "nameEn": "Rab Dhuure", "nameSo": "Rab Dhuure", "nameAr": "راب دوره", "latitude": 3.900, "longitude": 43.517}
+        ]}
+      ]
+    },
+    {
+      "id": "banaadir",
+      "nameEn": "Banaadir",
+      "nameSo": "Banaadir",
+      "nameAr": "بنادر",
+      "capitalId": "mogadishu",
+      "cities": [
+        {"id": "mogadishu", "nameEn": "Mogadishu", "nameSo": "Muqdisho", "nameAr": "مقديشو", "type": "CAPITAL", "latitude": 2.047, "longitude": 45.318, "districts": [
+          {"id": "mogadishu-abdiaziz", "nameEn": "Abdiaziz", "nameSo": "Cabdicasiis", "nameAr": "عبد العزيز", "latitude": 2.037, "longitude": 45.333},
+          {"id": "mogadishu-bondhere", "nameEn": "Bondhere", "nameSo": "Boondheere", "nameAr": "بوندهير", "latitude": 2.041, "longitude": 45.346},
+          {"id": "mogadishu-daynile", "nameEn": "Daynile", "nameSo": "Dayniile", "nameAr": "دينيل", "latitude": 2.070, "longitude": 45.283},
+          {"id": "mogadishu-dharkenley", "nameEn": "Dharkenley", "nameSo": "Dharkenley", "nameAr": "دهركينلي", "latitude": 2.017, "longitude": 45.300},
+          {"id": "mogadishu-hamar-jajab", "nameEn": "Hamar Jajab", "nameSo": "Xamar Jajab", "nameAr": "حمر ججب", "latitude": 2.028, "longitude": 45.328},
+          {"id": "mogadishu-hamar-weyne", "nameEn": "Hamar Weyne", "nameSo": "Xamar Weyne", "nameAr": "حمر وين", "latitude": 2.034, "longitude": 45.340},
+          {"id": "mogadishu-hodan", "nameEn": "Hodan", "nameSo": "Hodan", "nameAr": "حودان", "latitude": 2.045, "longitude": 45.320},
+          {"id": "mogadishu-hawl-wadaag", "nameEn": "Hawl Wadaag", "nameSo": "Hawl Wadaag", "nameAr": "هولوداغ", "latitude": 2.043, "longitude": 45.333},
+          {"id": "mogadishu-heliwaa", "nameEn": "Heliwaa", "nameSo": "Heliwaa", "nameAr": "حليوة", "latitude": 2.058, "longitude": 45.317},
+          {"id": "mogadishu-karan", "nameEn": "Karan", "nameSo": "Karaan", "nameAr": "كاران", "latitude": 2.053, "longitude": 45.337},
+          {"id": "mogadishu-shibis", "nameEn": "Shibis", "nameSo": "Shibis", "nameAr": "شيبس", "latitude": 2.040, "longitude": 45.342},
+          {"id": "mogadishu-shangani", "nameEn": "Shangani", "nameSo": "Shangaani", "nameAr": "شنغاني", "latitude": 2.036, "longitude": 45.335},
+          {"id": "mogadishu-waberi", "nameEn": "Waberi", "nameSo": "Waaberi", "nameAr": "وابري", "latitude": 2.039, "longitude": 45.324},
+          {"id": "mogadishu-wadajir", "nameEn": "Wadajir", "nameSo": "Wadajir", "nameAr": "ودجر", "latitude": 2.020, "longitude": 45.320},
+          {"id": "mogadishu-wardhigley", "nameEn": "Wardhigley", "nameSo": "Wardhiigley", "nameAr": "ورديغلي", "latitude": 2.048, "longitude": 45.333},
+          {"id": "mogadishu-yaqshid", "nameEn": "Yaqshid", "nameSo": "Yaaqshiid", "nameAr": "يقشيد", "latitude": 2.055, "longitude": 45.342},
+          {"id": "mogadishu-kahda", "nameEn": "Kahda", "nameSo": "Kahda", "nameAr": "كحدة", "latitude": 2.070, "longitude": 45.290}
+        ]}
+      ]
+    },
+    {
+      "id": "bari",
+      "nameEn": "Bari",
+      "nameSo": "Bari",
+      "nameAr": "باري",
+      "capitalId": "bosaso",
+      "cities": [
+        {"id": "bosaso", "nameEn": "Bosaso", "nameSo": "Boosaaso", "nameAr": "بوصاصو", "type": "CAPITAL", "latitude": 11.284, "longitude": 49.182, "districts": [
+          {"id": "bosaso-bosaso", "nameEn": "Bosaso", "nameSo": "Boosaaso", "nameAr": "بوصاصو", "latitude": 11.284, "longitude": 49.182}
+        ]},
+        {"id": "qandala", "nameEn": "Qandala", "nameSo": "Qandala", "nameAr": "قندلة", "type": "COASTAL", "latitude": 11.472, "longitude": 49.873, "districts": [
+          {"id": "qandala-qandala", "nameEn": "Qandala", "nameSo": "Qandala", "nameAr": "قندلة", "latitude": 11.472, "longitude": 49.873}
+        ]},
+        {"id": "caluula", "nameEn": "Caluula", "nameSo": "Caluula", "nameAr": "علولة", "type": "COASTAL", "latitude": 11.967, "longitude": 50.750, "districts": [
+          {"id": "caluula-caluula", "nameEn": "Caluula", "nameSo": "Caluula", "nameAr": "علولة", "latitude": 11.967, "longitude": 50.750}
+        ]},
+        {"id": "hafun", "nameEn": "Hafun", "nameSo": "Xaafuun", "nameAr": "حافون", "type": "COASTAL", "latitude": 10.417, "longitude": 51.267, "districts": [
+          {"id": "hafun-hafun", "nameEn": "Hafun", "nameSo": "Xaafuun", "nameAr": "حافون", "latitude": 10.417, "longitude": 51.267}
+        ]},
+        {"id": "qardho", "nameEn": "Qardho", "nameSo": "Qardho", "nameAr": "قرضو", "type": "CITY", "latitude": 9.500, "longitude": 49.083, "districts": [
+          {"id": "qardho-qardho", "nameEn": "Qardho", "nameSo": "Qardho", "nameAr": "قرضو", "latitude": 9.500, "longitude": 49.083}
+        ]},
+        {"id": "iskushuban", "nameEn": "Iskushuban", "nameSo": "Iskushuban", "nameAr": "إسكوشوبان", "type": "TOWN", "latitude": 10.283, "longitude": 49.917, "districts": [
+          {"id": "iskushuban-iskushuban", "nameEn": "Iskushuban", "nameSo": "Iskushuban", "nameAr": "إسكوشوبان", "latitude": 10.283, "longitude": 49.917}
+        ]},
+        {"id": "bandarbeyla", "nameEn": "Bandarbeyla", "nameSo": "Bandar Beyla", "nameAr": "بندربيلا", "type": "COASTAL", "latitude": 9.483, "longitude": 50.817, "districts": [
+          {"id": "bandarbeyla-bandarbeyla", "nameEn": "Bandarbeyla", "nameSo": "Bandar Beyla", "nameAr": "بندربيلا", "latitude": 9.483, "longitude": 50.817}
+        ]},
+        {"id": "ufayn", "nameEn": "Ufayn", "nameSo": "Ufeyn", "nameAr": "عفين", "type": "TOWN", "latitude": 10.733, "longitude": 49.750, "districts": [
+          {"id": "ufayn-ufayn", "nameEn": "Ufayn", "nameSo": "Ufeyn", "nameAr": "عفين", "latitude": 10.733, "longitude": 49.750}
+        ]},
+        {"id": "bargal", "nameEn": "Bargal", "nameSo": "Bargal", "nameAr": "برغل", "type": "COASTAL", "latitude": 10.933, "longitude": 51.000, "districts": [
+          {"id": "bargal-bargal", "nameEn": "Bargal", "nameSo": "Bargal", "nameAr": "برغل", "latitude": 10.933, "longitude": 51.000}
+        ]}
+      ]
+    },
+    {
+      "id": "bay",
+      "nameEn": "Bay",
+      "nameSo": "Bay",
+      "nameAr": "باي",
+      "capitalId": "baidoa",
+      "cities": [
+        {"id": "baidoa", "nameEn": "Baidoa", "nameSo": "Baydhabo", "nameAr": "بيدوا", "type": "CAPITAL", "latitude": 3.114, "longitude": 43.650, "districts": [
+          {"id": "baidoa-baidoa", "nameEn": "Baidoa", "nameSo": "Baydhabo", "nameAr": "بيدوا", "latitude": 3.114, "longitude": 43.650}
+        ]},
+        {"id": "buur-hakaba", "nameEn": "Buur Hakaba", "nameSo": "Buur Hakaba", "nameAr": "بور حكبة", "type": "TOWN", "latitude": 2.783, "longitude": 44.083, "districts": [
+          {"id": "buur-hakaba-buur-hakaba", "nameEn": "Buur Hakaba", "nameSo": "Buur Hakaba", "nameAr": "بور حكبة", "latitude": 2.783, "longitude": 44.083}
+        ]},
+        {"id": "diinsoor", "nameEn": "Diinsoor", "nameSo": "Diinsoor", "nameAr": "دينسور", "type": "TOWN", "latitude": 2.317, "longitude": 42.983, "districts": [
+          {"id": "diinsoor-diinsoor", "nameEn": "Diinsoor", "nameSo": "Diinsoor", "nameAr": "دينسور", "latitude": 2.317, "longitude": 42.983}
+        ]},
+        {"id": "qansahdhere", "nameEn": "Qansahdhere", "nameSo": "Qansax Dheere", "nameAr": "قنصحدير", "type": "TOWN", "latitude": 2.467, "longitude": 43.483, "districts": [
+          {"id": "qansahdhere-qansahdhere", "nameEn": "Qansahdhere", "nameSo": "Qansax Dheere", "nameAr": "قنصحدير", "latitude": 2.467, "longitude": 43.483}
+        ]}
+      ]
+    },
+    {
+      "id": "galguduud",
+      "nameEn": "Galguduud",
+      "nameSo": "Galguduud",
+      "nameAr": "جلجدود",
+      "capitalId": "dhusamareb",
+      "cities": [
+        {"id": "dhusamareb", "nameEn": "Dhusamareb", "nameSo": "Dhusamareeb", "nameAr": "دوسمريب", "type": "CAPITAL", "latitude": 5.535, "longitude": 46.386, "districts": [
+          {"id": "dhusamareb-dhusamareb", "nameEn": "Dhusamareb", "nameSo": "Dhusamareeb", "nameAr": "دوسمريب", "latitude": 5.535, "longitude": 46.386}
+        ]},
+        {"id": "abudwak", "nameEn": "Abudwak", "nameSo": "Abudwak", "nameAr": "أبو دوك", "type": "TOWN", "latitude": 5.467, "longitude": 46.083, "districts": [
+          {"id": "abudwak-abudwak", "nameEn": "Abudwak", "nameSo": "Abudwak", "nameAr": "أبو دوك", "latitude": 5.467, "longitude": 46.083}
+        ]},
+        {"id": "adado", "nameEn": "Adado", "nameSo": "Adado", "nameAr": "عدعدو", "type": "TOWN", "latitude": 5.183, "longitude": 46.633, "districts": [
+          {"id": "adado-adado", "nameEn": "Adado", "nameSo": "Adado", "nameAr": "عدعدو", "latitude": 5.183, "longitude": 46.633}
+        ]},
+        {"id": "el-buur", "nameEn": "El Buur", "nameSo": "Ceel Buur", "nameAr": "البور", "type": "TOWN", "latitude": 4.683, "longitude": 46.617, "districts": [
+          {"id": "el-buur-el-buur", "nameEn": "El Buur", "nameSo": "Ceel Buur", "nameAr": "البور", "latitude": 4.683, "longitude": 46.617}
+        ]},
+        {"id": "el-dher", "nameEn": "El Dher", "nameSo": "Ceel Dheer", "nameAr": "الدير", "type": "TOWN", "latitude": 5.133, "longitude": 46.317, "districts": [
+          {"id": "el-dher-el-dher", "nameEn": "El Dher", "nameSo": "Ceel Dheer", "nameAr": "الدير", "latitude": 5.133, "longitude": 46.317}
+        ]},
+        {"id": "guriel", "nameEn": "Guriel", "nameSo": "Guriceel", "nameAr": "غورييل", "type": "TOWN", "latitude": 5.317, "longitude": 46.383, "districts": [
+          {"id": "guriel-guriel", "nameEn": "Guriel", "nameSo": "Guriceel", "nameAr": "غورييل", "latitude": 5.317, "longitude": 46.383}
+        ]}
+      ]
+    },
+    {
+      "id": "gedo",
+      "nameEn": "Gedo",
+      "nameSo": "Gedo",
+      "nameAr": "جدو",
+      "capitalId": "garbahaarey",
+      "cities": [
+        {"id": "garbahaarey", "nameEn": "Garbahaarey", "nameSo": "Garbahaarey", "nameAr": "غربهاري", "type": "CAPITAL", "latitude": 3.328, "longitude": 42.221, "districts": [
+          {"id": "garbahaarey-garbahaarey", "nameEn": "Garbahaarey", "nameSo": "Garbahaarey", "nameAr": "غربهاري", "latitude": 3.328, "longitude": 42.221}
+        ]},
+        {"id": "baardheere", "nameEn": "Baardheere", "nameSo": "Baardheere", "nameAr": "بارديرا", "type": "CITY", "latitude": 2.345, "longitude": 42.276, "districts": [
+          {"id": "baardheere-baardheere", "nameEn": "Baardheere", "nameSo": "Baardheere", "nameAr": "بارديرا", "latitude": 2.345, "longitude": 42.276}
+        ]},
+        {"id": "beled-hawo", "nameEn": "Beled Hawo", "nameSo": "Beled Xaawo", "nameAr": "بلد حواء", "type": "CITY", "latitude": 3.936, "longitude": 41.865, "districts": [
+          {"id": "beled-hawo-beled-hawo", "nameEn": "Beled Hawo", "nameSo": "Beled Xaawo", "nameAr": "بلد حواء", "latitude": 3.936, "longitude": 41.865}
+        ]},
+        {"id": "buurdhuubo", "nameEn": "Buurdhuubo", "nameSo": "Buurdhuubo", "nameAr": "بوردهوبو", "type": "TOWN", "latitude": 3.933, "longitude": 42.533, "districts": [
+          {"id": "buurdhuubo-buurdhuubo", "nameEn": "Buurdhuubo", "nameSo": "Buurdhuubo", "nameAr": "بوردهوبو", "latitude": 3.933, "longitude": 42.533}
+        ]},
+        {"id": "doolow", "nameEn": "Doolow", "nameSo": "Doolow", "nameAr": "دولو", "type": "TOWN", "latitude": 4.167, "longitude": 42.067, "districts": [
+          {"id": "doolow-doolow", "nameEn": "Doolow", "nameSo": "Doolow", "nameAr": "دولو", "latitude": 4.167, "longitude": 42.067}
+        ]},
+        {"id": "el-wak", "nameEn": "El Wak", "nameSo": "Ceel Waaq", "nameAr": "الواق", "type": "TOWN", "latitude": 2.802, "longitude": 41.466, "districts": [
+          {"id": "el-wak-el-wak", "nameEn": "El Wak", "nameSo": "Ceel Waaq", "nameAr": "الواق", "latitude": 2.802, "longitude": 41.466}
+        ]},
+        {"id": "luuq", "nameEn": "Luuq", "nameSo": "Luuq", "nameAr": "لوق", "type": "CITY", "latitude": 3.803, "longitude": 42.544, "districts": [
+          {"id": "luuq-luuq", "nameEn": "Luuq", "nameSo": "Luuq", "nameAr": "لوق", "latitude": 3.803, "longitude": 42.544}
+        ]}
+      ]
+    },
+    {
+      "id": "hiran",
+      "nameEn": "Hiran",
+      "nameSo": "Hiiraan",
+      "nameAr": "هيران",
+      "capitalId": "beledweyne",
+      "cities": [
+        {"id": "beledweyne", "nameEn": "Beledweyne", "nameSo": "Beledweyne", "nameAr": "بلد وين", "type": "CAPITAL", "latitude": 4.736, "longitude": 45.204, "districts": [
+          {"id": "beledweyne-beledweyne", "nameEn": "Beledweyne", "nameSo": "Beledweyne", "nameAr": "بلد وين", "latitude": 4.736, "longitude": 45.204}
+        ]},
+        {"id": "buloburde", "nameEn": "Buloburde", "nameSo": "Buulo Burte", "nameAr": "بلوبردي", "type": "TOWN", "latitude": 3.850, "longitude": 45.567, "districts": [
+          {"id": "buloburde-buloburde", "nameEn": "Buloburde", "nameSo": "Buulo Burte", "nameAr": "بلوبردي", "latitude": 3.850, "longitude": 45.567}
+        ]},
+        {"id": "jalalaqsi", "nameEn": "Jalalaqsi", "nameSo": "Jalalaqsi", "nameAr": "جلالاقسي", "type": "TOWN", "latitude": 3.383, "longitude": 45.600, "districts": [
+          {"id": "jalalaqsi-jalalaqsi", "nameEn": "Jalalaqsi", "nameSo": "Jalalaqsi", "nameAr": "جلالاقسي", "latitude": 3.383, "longitude": 45.600}
+        ]}
+      ]
+    },
+    {
+      "id": "lower-juba",
+      "nameEn": "Lower Juba",
+      "nameSo": "Jubbada Hoose",
+      "nameAr": "جوبا السفلى",
+      "capitalId": "kismayo",
+      "cities": [
+        {"id": "kismayo", "nameEn": "Kismayo", "nameSo": "Kismaayo", "nameAr": "كيسمايو", "type": "CAPITAL", "latitude": -0.358, "longitude": 42.545, "districts": [
+          {"id": "kismayo-kismayo", "nameEn": "Kismayo", "nameSo": "Kismaayo", "nameAr": "كيسمايو", "latitude": -0.358, "longitude": 42.545}
+        ]},
+        {"id": "afmadow", "nameEn": "Afmadow", "nameSo": "Afmadow", "nameAr": "أفمادو", "type": "TOWN", "latitude": 0.150, "longitude": 42.067, "districts": [
+          {"id": "afmadow-afmadow", "nameEn": "Afmadow", "nameSo": "Afmadow", "nameAr": "أفمادو", "latitude": 0.150, "longitude": 42.067}
+        ]},
+        {"id": "badhaadhe", "nameEn": "Badhaadhe", "nameSo": "Badhaadhe", "nameAr": "بضعد", "type": "COASTAL", "latitude": -1.000, "longitude": 41.917, "districts": [
+          {"id": "badhaadhe-badhaadhe", "nameEn": "Badhaadhe", "nameSo": "Badhaadhe", "nameAr": "بضعد", "latitude": -1.000, "longitude": 41.917}
+        ]},
+        {"id": "jamame", "nameEn": "Jamame", "nameSo": "Jamaame", "nameAr": "جمامة", "type": "TOWN", "latitude": -0.067, "longitude": 42.750, "districts": [
+          {"id": "jamame-jamame", "nameEn": "Jamame", "nameSo": "Jamaame", "nameAr": "جمامة", "latitude": -0.067, "longitude": 42.750}
+        ]}
+      ]
+    },
+    {
+      "id": "lower-shabelle",
+      "nameEn": "Lower Shabelle",
+      "nameSo": "Shabeellaha Hoose",
+      "nameAr": "شبيلي السفلى",
+      "capitalId": "marka",
+      "cities": [
+        {"id": "marka", "nameEn": "Marka", "nameSo": "Marka", "nameAr": "مركة", "type": "CAPITAL", "latitude": 1.716, "longitude": 44.772, "districts": [
+          {"id": "marka-marka", "nameEn": "Marka", "nameSo": "Marka", "nameAr": "مركة", "latitude": 1.716, "longitude": 44.772}
+        ]},
+        {"id": "afgooye", "nameEn": "Afgooye", "nameSo": "Afgooye", "nameAr": "أفغوي", "type": "CITY", "latitude": 2.138, "longitude": 45.121, "districts": [
+          {"id": "afgooye-afgooye", "nameEn": "Afgooye", "nameSo": "Afgooye", "nameAr": "أفغوي", "latitude": 2.138, "longitude": 45.121}
+        ]},
+        {"id": "barawa", "nameEn": "Barawa", "nameSo": "Baraawe", "nameAr": "براوا", "type": "COASTAL", "latitude": 1.110, "longitude": 44.030, "districts": [
+          {"id": "barawa-barawa", "nameEn": "Barawa", "nameSo": "Baraawe", "nameAr": "براوا", "latitude": 1.110, "longitude": 44.030}
+        ]},
+        {"id": "kurtunwarey", "nameEn": "Kurtunwarey", "nameSo": "Kurtunwarey", "nameAr": "كورتونواري", "type": "TOWN", "latitude": 1.600, "longitude": 44.450, "districts": [
+          {"id": "kurtunwarey-kurtunwarey", "nameEn": "Kurtunwarey", "nameSo": "Kurtunwarey", "nameAr": "كورتونواري", "latitude": 1.600, "longitude": 44.450}
+        ]},
+        {"id": "qoryooley", "nameEn": "Qoryooley", "nameSo": "Qoryooley", "nameAr": "قوريولي", "type": "TOWN", "latitude": 1.783, "longitude": 44.533, "districts": [
+          {"id": "qoryooley-qoryooley", "nameEn": "Qoryooley", "nameSo": "Qoryooley", "nameAr": "قوريولي", "latitude": 1.783, "longitude": 44.533}
+        ]},
+        {"id": "sablale", "nameEn": "Sablale", "nameSo": "Sablale", "nameAr": "سبلالي", "type": "TOWN", "latitude": 1.717, "longitude": 44.433, "districts": [
+          {"id": "sablale-sablale", "nameEn": "Sablale", "nameSo": "Sablale", "nameAr": "سبلالي", "latitude": 1.717, "longitude": 44.433}
+        ]},
+        {"id": "wanlaweyn", "nameEn": "Wanlaweyn", "nameSo": "Wanlaweyn", "nameAr": "وانلاوين", "type": "TOWN", "latitude": 2.618, "longitude": 44.894, "districts": [
+          {"id": "wanlaweyn-wanlaweyn", "nameEn": "Wanlaweyn", "nameSo": "Wanlaweyn", "nameAr": "وانلاوين", "latitude": 2.618, "longitude": 44.894}
+        ]}
+      ]
+    },
+    {
+      "id": "middle-juba",
+      "nameEn": "Middle Juba",
+      "nameSo": "Jubbada Dhexe",
+      "nameAr": "جوبا الوسطى",
+      "capitalId": "buaale",
+      "cities": [
+        {"id": "buaale", "nameEn": "Bu'ale", "nameSo": "Bu'aale", "nameAr": "بوعلي", "type": "CAPITAL", "latitude": 1.083, "longitude": 42.583, "districts": [
+          {"id": "buaale-buaale", "nameEn": "Bu'ale", "nameSo": "Bu'aale", "nameAr": "بوعلي", "latitude": 1.083, "longitude": 42.583}
+        ]},
+        {"id": "dujuma", "nameEn": "Dujuma", "nameSo": "Dujuuma", "nameAr": "دوجوما", "type": "TOWN", "latitude": 0.917, "longitude": 42.567, "districts": [
+          {"id": "dujuma-dujuma", "nameEn": "Dujuma", "nameSo": "Dujuuma", "nameAr": "دوجوما", "latitude": 0.917, "longitude": 42.567}
+        ]},
+        {"id": "jilib", "nameEn": "Jilib", "nameSo": "Jilib", "nameAr": "جلب", "type": "TOWN", "latitude": 0.494, "longitude": 42.774, "districts": [
+          {"id": "jilib-jilib", "nameEn": "Jilib", "nameSo": "Jilib", "nameAr": "جلب", "latitude": 0.494, "longitude": 42.774}
+        ]},
+        {"id": "sakow", "nameEn": "Sakow", "nameSo": "Sakow", "nameAr": "ساكو", "type": "TOWN", "latitude": 1.600, "longitude": 42.983, "districts": [
+          {"id": "sakow-sakow", "nameEn": "Sakow", "nameSo": "Sakow", "nameAr": "ساكو", "latitude": 1.600, "longitude": 42.983}
+        ]}
+      ]
+    },
+    {
+      "id": "middle-shabelle",
+      "nameEn": "Middle Shabelle",
+      "nameSo": "Shabeellaha Dhexe",
+      "nameAr": "شبيلي الوسطى",
+      "capitalId": "jowhar",
+      "cities": [
+        {"id": "jowhar", "nameEn": "Jowhar", "nameSo": "Jowhar", "nameAr": "جوهر", "type": "CAPITAL", "latitude": 2.781, "longitude": 45.501, "districts": [
+          {"id": "jowhar-jowhar", "nameEn": "Jowhar", "nameSo": "Jowhar", "nameAr": "جوهر", "latitude": 2.781, "longitude": 45.501}
+        ]},
+        {"id": "adale", "nameEn": "Adale", "nameSo": "Adale", "nameAr": "أدالي", "type": "COASTAL", "latitude": 2.700, "longitude": 46.167, "districts": [
+          {"id": "adale-adale", "nameEn": "Adale", "nameSo": "Adale", "nameAr": "أدالي", "latitude": 2.700, "longitude": 46.167}
+        ]},
+        {"id": "balad", "nameEn": "Balad", "nameSo": "Balcad", "nameAr": "بلد", "type": "TOWN", "latitude": 2.650, "longitude": 45.550, "districts": [
+          {"id": "balad-balad", "nameEn": "Balad", "nameSo": "Balcad", "nameAr": "بلد", "latitude": 2.650, "longitude": 45.550}
+        ]},
+        {"id": "mahaday", "nameEn": "Mahaday", "nameSo": "Mahadaay", "nameAr": "مهداي", "type": "TOWN", "latitude": 2.850, "longitude": 45.567, "districts": [
+          {"id": "mahaday-mahaday", "nameEn": "Mahaday", "nameSo": "Mahadaay", "nameAr": "مهداي", "latitude": 2.850, "longitude": 45.567}
+        ]},
+        {"id": "runirgod", "nameEn": "Runirgod", "nameSo": "Runirgod", "nameAr": "رونيرجود", "type": "TOWN", "latitude": 2.467, "longitude": 45.467, "districts": [
+          {"id": "runirgod-runirgod", "nameEn": "Runirgod", "nameSo": "Runirgod", "nameAr": "رونيرجود", "latitude": 2.467, "longitude": 45.467}
+        ]},
+        {"id": "warsheikh", "nameEn": "Warsheikh", "nameSo": "Warsheikh", "nameAr": "وارشيخ", "type": "COASTAL", "latitude": 2.300, "longitude": 45.783, "districts": [
+          {"id": "warsheikh-warsheikh", "nameEn": "Warsheikh", "nameSo": "Warsheikh", "nameAr": "وارشيخ", "latitude": 2.300, "longitude": 45.783}
+        ]}
+      ]
+    },
+    {
+      "id": "mudug",
+      "nameEn": "Mudug",
+      "nameSo": "Mudug",
+      "nameAr": "مدج",
+      "capitalId": "galkayo",
+      "cities": [
+        {"id": "galkayo", "nameEn": "Galkayo", "nameSo": "Gaalkacyo", "nameAr": "جالكعيو", "type": "CAPITAL", "latitude": 6.770, "longitude": 47.431, "districts": [
+          {"id": "galkayo-galkayo", "nameEn": "Galkayo", "nameSo": "Gaalkacyo", "nameAr": "جالكعيو", "latitude": 6.770, "longitude": 47.431}
+        ]},
+        {"id": "galdogob", "nameEn": "Galdogob", "nameSo": "Galdogob", "nameAr": "غالدوغوب", "type": "TOWN", "latitude": 7.033, "longitude": 47.050, "districts": [
+          {"id": "galdogob-galdogob", "nameEn": "Galdogob", "nameSo": "Galdogob", "nameAr": "غالدوغوب", "latitude": 7.033, "longitude": 47.050}
+        ]},
+        {"id": "harardhere", "nameEn": "Harardhere", "nameSo": "Harardheere", "nameAr": "هرارديري", "type": "COASTAL", "latitude": 4.650, "longitude": 47.850, "districts": [
+          {"id": "harardhere-harardhere", "nameEn": "Harardhere", "nameSo": "Harardheere", "nameAr": "هرارديري", "latitude": 4.650, "longitude": 47.850}
+        ]},
+        {"id": "hobyo", "nameEn": "Hobyo", "nameSo": "Hobyo", "nameAr": "هوبيو", "type": "COASTAL", "latitude": 5.350, "longitude": 48.533, "districts": [
+          {"id": "hobyo-hobyo", "nameEn": "Hobyo", "nameSo": "Hobyo", "nameAr": "هوبيو", "latitude": 5.350, "longitude": 48.533}
+        ]},
+        {"id": "jariiban", "nameEn": "Jariiban", "nameSo": "Jariiban", "nameAr": "جاريبان", "type": "TOWN", "latitude": 7.217, "longitude": 48.850, "districts": [
+          {"id": "jariiban-jariiban", "nameEn": "Jariiban", "nameSo": "Jariiban", "nameAr": "جاريبان", "latitude": 7.217, "longitude": 48.850}
+        ]}
+      ]
+    },
+    {
+      "id": "nugaal",
+      "nameEn": "Nugaal",
+      "nameSo": "Nugaal",
+      "nameAr": "نوغال",
+      "capitalId": "garowe",
+      "cities": [
+        {"id": "garowe", "nameEn": "Garowe", "nameSo": "Garowe", "nameAr": "غاروي", "type": "CAPITAL", "latitude": 8.408, "longitude": 48.484, "districts": [
+          {"id": "garowe-garowe", "nameEn": "Garowe", "nameSo": "Garowe", "nameAr": "غاروي", "latitude": 8.408, "longitude": 48.484}
+        ]},
+        {"id": "burtinle", "nameEn": "Burtinle", "nameSo": "Burtinle", "nameAr": "بورتینلي", "type": "TOWN", "latitude": 7.700, "longitude": 48.467, "districts": [
+          {"id": "burtinle-burtinle", "nameEn": "Burtinle", "nameSo": "Burtinle", "nameAr": "بورتینلي", "latitude": 7.700, "longitude": 48.467}
+        ]},
+        {"id": "dangorayo", "nameEn": "Dangorayo", "nameSo": "Dangorayo", "nameAr": "دانغورايو", "type": "TOWN", "latitude": 8.317, "longitude": 48.883, "districts": [
+          {"id": "dangorayo-dangorayo", "nameEn": "Dangorayo", "nameSo": "Dangorayo", "nameAr": "دانغورايو", "latitude": 8.317, "longitude": 48.883}
+        ]},
+        {"id": "eyl", "nameEn": "Eyl", "nameSo": "Eyl", "nameAr": "أيل", "type": "COASTAL", "latitude": 7.983, "longitude": 49.817, "districts": [
+          {"id": "eyl-eyl", "nameEn": "Eyl", "nameSo": "Eyl", "nameAr": "أيل", "latitude": 7.983, "longitude": 49.817}
+        ]}
+      ]
+    },
+    {
+      "id": "sanaag",
+      "nameEn": "Sanaag",
+      "nameSo": "Sanaag",
+      "nameAr": "سناج",
+      "capitalId": "erigavo",
+      "cities": [
+        {"id": "erigavo", "nameEn": "Erigavo", "nameSo": "Ceerigaabo", "nameAr": "إريغافو", "type": "CAPITAL", "latitude": 10.616, "longitude": 47.368, "districts": [
+          {"id": "erigavo-erigavo", "nameEn": "Erigavo", "nameSo": "Ceerigaabo", "nameAr": "إريغافو", "latitude": 10.616, "longitude": 47.368}
+        ]},
+        {"id": "badhan", "nameEn": "Badhan", "nameSo": "Badhan", "nameAr": "بدهان", "type": "TOWN", "latitude": 10.717, "longitude": 48.333, "districts": [
+          {"id": "badhan-badhan", "nameEn": "Badhan", "nameSo": "Badhan", "nameAr": "بدهان", "latitude": 10.717, "longitude": 48.333}
+        ]},
+        {"id": "dhahar", "nameEn": "Dhahar", "nameSo": "Dhahar", "nameAr": "ظهار", "type": "TOWN", "latitude": 9.750, "longitude": 48.817, "districts": [
+          {"id": "dhahar-dhahar", "nameEn": "Dhahar", "nameSo": "Dhahar", "nameAr": "ظهار", "latitude": 9.750, "longitude": 48.817}
+        ]},
+        {"id": "el-afweyn", "nameEn": "El Afweyn", "nameSo": "Ceel Afweyn", "nameAr": "الأفين", "type": "TOWN", "latitude": 9.950, "longitude": 46.900, "districts": [
+          {"id": "el-afweyn-el-afweyn", "nameEn": "El Afweyn", "nameSo": "Ceel Afweyn", "nameAr": "الأفين", "latitude": 9.950, "longitude": 46.900}
+        ]},
+        {"id": "hingalol", "nameEn": "Hingalol", "nameSo": "Hingalol", "nameAr": "هنغالول", "type": "TOWN", "latitude": 10.733, "longitude": 48.250, "districts": [
+          {"id": "hingalol-hingalol", "nameEn": "Hingalol", "nameSo": "Hingalol", "nameAr": "هنغالول", "latitude": 10.733, "longitude": 48.250}
+        ]},
+        {"id": "las-khorey", "nameEn": "Las Khorey", "nameSo": "Laasqoray", "nameAr": "لاس خوري", "type": "COASTAL", "latitude": 11.167, "longitude": 48.200, "districts": [
+          {"id": "las-khorey-las-khorey", "nameEn": "Las Khorey", "nameSo": "Laasqoray", "nameAr": "لاس خوري", "latitude": 11.167, "longitude": 48.200}
+        ]},
+        {"id": "maydh", "nameEn": "Maydh", "nameSo": "Maydh", "nameAr": "ميد", "type": "COASTAL", "latitude": 11.005, "longitude": 47.110, "districts": [
+          {"id": "maydh-maydh", "nameEn": "Maydh", "nameSo": "Maydh", "nameAr": "ميد", "latitude": 11.005, "longitude": 47.110}
+        ]}
+      ]
+    },
+    {
+      "id": "sool",
+      "nameEn": "Sool",
+      "nameSo": "Sool",
+      "nameAr": "سول",
+      "capitalId": "las-anod",
+      "cities": [
+        {"id": "las-anod", "nameEn": "Las Anod", "nameSo": "Laascaanood", "nameAr": "لاسعنود", "type": "CAPITAL", "latitude": 8.477, "longitude": 47.359, "districts": [
+          {"id": "las-anod-las-anod", "nameEn": "Las Anod", "nameSo": "Laascaanood", "nameAr": "لاسعنود", "latitude": 8.477, "longitude": 47.359}
+        ]},
+        {"id": "aynabo", "nameEn": "Aynabo", "nameSo": "Caynabo", "nameAr": "عينابو", "type": "TOWN", "latitude": 8.833, "longitude": 46.983, "districts": [
+          {"id": "aynabo-aynabo", "nameEn": "Aynabo", "nameSo": "Caynabo", "nameAr": "عينابو", "latitude": 8.833, "longitude": 46.983}
+        ]},
+        {"id": "hudun", "nameEn": "Hudun", "nameSo": "Xudun", "nameAr": "هودون", "type": "TOWN", "latitude": 9.117, "longitude": 47.317, "districts": [
+          {"id": "hudun-hudun", "nameEn": "Hudun", "nameSo": "Xudun", "nameAr": "هودون", "latitude": 9.117, "longitude": 47.317}
+        ]},
+        {"id": "taleh", "nameEn": "Taleh", "nameSo": "Taleex", "nameAr": "طالح", "type": "TOWN", "latitude": 9.150, "longitude": 47.983, "districts": [
+          {"id": "taleh-taleh", "nameEn": "Taleh", "nameSo": "Taleex", "nameAr": "طالح", "latitude": 9.150, "longitude": 47.983}
+        ]}
+      ]
+    },
+    {
+      "id": "togdheer",
+      "nameEn": "Togdheer",
+      "nameSo": "Togdheer",
+      "nameAr": "توغدير",
+      "capitalId": "burao",
+      "cities": [
+        {"id": "burao", "nameEn": "Burao", "nameSo": "Burco", "nameAr": "بوراو", "type": "CAPITAL", "latitude": 9.522, "longitude": 45.534, "districts": [
+          {"id": "burao-burao", "nameEn": "Burao", "nameSo": "Burco", "nameAr": "بوراو", "latitude": 9.522, "longitude": 45.534}
+        ]},
+        {"id": "buhoodle", "nameEn": "Buhoodle", "nameSo": "Buuhoodle", "nameAr": "بوهودلي", "type": "TOWN", "latitude": 8.233, "longitude": 46.333, "districts": [
+          {"id": "buhoodle-buhoodle", "nameEn": "Buhoodle", "nameSo": "Buuhoodle", "nameAr": "بوهودلي", "latitude": 8.233, "longitude": 46.333}
+        ]},
+        {"id": "oodweyne", "nameEn": "Oodweyne", "nameSo": "Oodweyne", "nameAr": "عودوين", "type": "TOWN", "latitude": 9.400, "longitude": 45.067, "districts": [
+          {"id": "oodweyne-oodweyne", "nameEn": "Oodweyne", "nameSo": "Oodweyne", "nameAr": "عودوين", "latitude": 9.400, "longitude": 45.067}
+        ]},
+        {"id": "sheikh", "nameEn": "Sheikh", "nameSo": "Sheikh", "nameAr": "شيخ", "type": "TOWN", "latitude": 9.933, "longitude": 45.183, "districts": [
+          {"id": "sheikh-sheikh", "nameEn": "Sheikh", "nameSo": "Sheikh", "nameAr": "شيخ", "latitude": 9.933, "longitude": 45.183}
+        ]}
+      ]
+    },
+    {
+      "id": "woqooyi-galbeed",
+      "nameEn": "Woqooyi Galbeed",
+      "nameSo": "Woqooyi Galbeed",
+      "nameAr": "وقوي غلبيد",
+      "capitalId": "hargeisa",
+      "cities": [
+        {"id": "hargeisa", "nameEn": "Hargeisa", "nameSo": "Hargeysa", "nameAr": "هرجيسا", "type": "CAPITAL", "latitude": 9.560, "longitude": 44.065, "districts": [
+          {"id": "hargeisa-hargeisa", "nameEn": "Hargeisa", "nameSo": "Hargeysa", "nameAr": "هرجيسا", "latitude": 9.560, "longitude": 44.065}
+        ]},
+        {"id": "berbera", "nameEn": "Berbera", "nameSo": "Berbera", "nameAr": "بربرة", "type": "COASTAL", "latitude": 10.440, "longitude": 45.014, "districts": [
+          {"id": "berbera-berbera", "nameEn": "Berbera", "nameSo": "Berbera", "nameAr": "بربرة", "latitude": 10.440, "longitude": 45.014}
+        ]},
+        {"id": "gabiley", "nameEn": "Gabiley", "nameSo": "Gabiley", "nameAr": "غابيلي", "type": "TOWN", "latitude": 9.700, "longitude": 43.617, "districts": [
+          {"id": "gabiley-gabiley", "nameEn": "Gabiley", "nameSo": "Gabiley", "nameAr": "غابيلي", "latitude": 9.700, "longitude": 43.617}
+        ]},
+        {"id": "salahlay", "nameEn": "Salahlay", "nameSo": "Salahlay", "nameAr": "سلحلي", "type": "TOWN", "latitude": 9.717, "longitude": 43.283, "districts": [
+          {"id": "salahlay-salahlay", "nameEn": "Salahlay", "nameSo": "Salahlay", "nameAr": "سلحلي", "latitude": 9.717, "longitude": 43.283}
+        ]}
+      ]
+    }
+  ]
+}

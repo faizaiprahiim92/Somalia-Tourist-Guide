@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/guideDetailsScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_ivory"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    tools:context=".ui.guides.GuideEntryDetailsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="28dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:background="@color/surface_muted">
+
+            <ImageView
+                android:id="@+id/ivGuideHero"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_guide_photo"
+                android:scaleType="centerCrop"
+                android:src="@drawable/bg_photo_placeholder" />
+
+            <LinearLayout
+                android:id="@+id/heroGuidePending"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivGuideHeroIcon"
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:contentDescription="@string/guide_photo_pending"
+                    android:src="@drawable/ic_cat_culture"
+                    app:tint="@color/accent_gold_dark" />
+
+                <TextView
+                    style="@style/TextAppearance.Somalia.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/guide_photo_pending"
+                    android:textColor="@color/accent_gold_dark" />
+
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnGuideDetailsBack"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_gravity="top|start"
+                android:layout_margin="16dp"
+                android:background="@drawable/bg_glass_circle"
+                android:contentDescription="@string/cd_back"
+                android:padding="11dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_chevron_left"
+                app:tint="@color/primary_emerald_dark" />
+
+            <ImageButton
+                android:id="@+id/btnGuideFavoriteDetail"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_gravity="top|end"
+                android:layout_margin="16dp"
+                android:background="@drawable/bg_glass_circle"
+                android:contentDescription="@string/cd_favorite_save"
+                android:padding="11dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_favorite"
+                app:tint="@color/primary_emerald_dark" />
+
+        </FrameLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-26dp"
+            app:cardBackgroundColor="@color/surface_card_light"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingTop="22dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvGuideStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge_sand"
+                        android:text="@string/status_needs_review"
+                        android:textColor="@color/accent_gold_dark"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvGuideCategory"
+                        style="@style/TextAppearance.Somalia.Caption"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        tools:text="Heritage" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvGuideName"
+                    style="@style/TextAppearance.Somalia.Display"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textSize="29sp"
+                    tools:text="Laas Geel rock art" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:contentDescription="@string/details_location"
+                        android:src="@drawable/ic_location"
+                        app:tint="@color/accent_ocean" />
+
+                    <TextView
+                        android:id="@+id/tvGuideLocation"
+                        style="@style/TextAppearance.Somalia.Body.Muted"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        tools:text="Hargeisa, Woqooyi Galbeed" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvGuideAddress"
+                    style="@style/TextAppearance.Somalia.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="21dp"
+                    android:layout_marginTop="4dp"
+                    tools:text="Bakaara Market, Mogadishu" />
+
+                <TextView
+                    android:id="@+id/tvGuideImageCredit"
+                    style="@style/TextAppearance.Somalia.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:visibility="gone"
+                    tools:text="Photo: Contributor, CC BY-SA 4.0"
+                    tools:visibility="visible" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardGuideWarning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/status_safety_warning_bg"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/status_safety_warning"
+                    app:strokeWidth="1dp"
+                    tools:visibility="visible">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="12dp">
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:layout_marginTop="1dp"
+                            android:contentDescription="@string/guide_emergency_title"
+                            android:src="@drawable/ic_info"
+                            app:tint="@color/status_safety_warning" />
+
+                        <TextView
+                            style="@style/TextAppearance.Somalia.Caption"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:text="@string/guide_emergency_warning"
+                            android:textColor="@color/status_safety_warning"
+                            android:textSize="11sp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    style="@style/TextAppearance.Somalia.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/guide_detail_about" />
+
+                <TextView
+                    android:id="@+id/tvGuideDescription"
+                    style="@style/TextAppearance.Somalia.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    tools:text="Description" />
+
+                <TextView
+                    style="@style/TextAppearance.Somalia.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="@string/guide_detail_contact" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardGuideContact"
+                    style="@style/Widget.Somalia.Card.Luxury"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="4dp">
+
+                        <LinearLayout
+                            android:id="@+id/rowGuidePhone"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="12dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:contentDescription="@string/guide_detail_call"
+                                android:src="@drawable/ic_phone"
+                                app:tint="@color/primary_emerald" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    style="@style/TextAppearance.Somalia.Caption"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/guide_detail_phone" />
+
+                                <TextView
+                                    android:id="@+id/tvGuidePhone"
+                                    style="@style/TextAppearance.Somalia.Body"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:textStyle="bold"
+                                    tools:text="+252 61 1234567" />
+
+                            </LinearLayout>
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:contentDescription="@string/guide_detail_call"
+                                android:src="@drawable/ic_chevron_right"
+                                app:tint="@color/text_tertiary_light" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:id="@+id/dividerGuidePhone"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginStart="44dp"
+                            android:background="@color/divider_soft" />
+
+                        <LinearLayout
+                            android:id="@+id/rowGuideEmail"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="12dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:contentDescription="@string/guide_detail_email"
+                                android:src="@drawable/ic_mail"
+                                app:tint="@color/primary_emerald" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    style="@style/TextAppearance.Somalia.Caption"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/guide_detail_email" />
+
+                                <TextView
+                                    android:id="@+id/tvGuideEmail"
+                                    style="@style/TextAppearance.Somalia.Body"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    tools:text="info@example.com" />
+
+                            </LinearLayout>
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:contentDescription="@string/guide_detail_email"
+                                android:src="@drawable/ic_chevron_right"
+                                app:tint="@color/text_tertiary_light" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:id="@+id/dividerGuideEmail"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginStart="44dp"
+                            android:background="@color/divider_soft" />
+
+                        <LinearLayout
+                            android:id="@+id/rowGuideWebsite"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="12dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:contentDescription="@string/guide_detail_website"
+                                android:src="@drawable/ic_globe"
+                                app:tint="@color/primary_emerald" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    style="@style/TextAppearance.Somalia.Caption"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/guide_detail_website" />
+
+                                <TextView
+                                    android:id="@+id/tvGuideWebsite"
+                                    style="@style/TextAppearance.Somalia.Body"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    tools:text="example.com" />
+
+                            </LinearLayout>
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:contentDescription="@string/guide_detail_website"
+                                android:src="@drawable/ic_chevron_right"
+                                app:tint="@color/text_tertiary_light" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:id="@+id/dividerGuideAddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginStart="44dp"
+                            android:background="@color/divider_soft" />
+
+                        <LinearLayout
+                            android:id="@+id/rowGuideAddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="12dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:contentDescription="@string/guide_detail_address"
+                                android:src="@drawable/ic_location"
+                                app:tint="@color/primary_emerald" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    style="@style/TextAppearance.Somalia.Caption"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/guide_detail_address" />
+
+                                <TextView
+                                    android:id="@+id/tvGuideContactAddress"
+                                    style="@style/TextAppearance.Somalia.Body"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    tools:text="Bakaara Market, Mogadishu" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:id="@+id/tvGuideNoContact"
+                    style="@style/TextAppearance.Somalia.Body.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/guide_detail_no_contact"
+                    android:visibility="gone" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGuidePrimary"
+                    style="@style/Widget.Somalia.Button.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="18dp"
+                    android:text="@string/guide_detail_call"
+                    app:icon="@drawable/ic_phone"
+                    app:iconGravity="textStart" />
+
+                <TextView
+                    android:id="@+id/tvGuideCallNote"
+                    style="@style/TextAppearance.Somalia.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:text="@string/guide_detail_call_confirm" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnGuideOpenMap"
+                        style="@style/Widget.Somalia.Button.Outlined"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_marginEnd="5dp"
+                        android:layout_weight="1"
+                        android:text="@string/guide_detail_map"
+                        android:visibility="gone"
+                        app:icon="@drawable/ic_map"
+                        app:iconGravity="textStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnGuideShare"
+                        style="@style/Widget.Somalia.Button.Outlined"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_weight="1"
+                        android:text="@string/guide_share"
+                        app:icon="@drawable/ic_share"
+                        app:iconGravity="textStart" />
+
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGuideLinkedDestination"
+                    style="@style/Widget.Somalia.Button.Ghost"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/guide_linked_destination"
+                    android:visibility="gone"
+                    app:icon="@drawable/ic_arrow_forward"
+                    app:iconGravity="textEnd" />
+
+                <TextView
+                    style="@style/TextAppearance.Somalia.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/guide_detail_source" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.Somalia.Card.Luxury"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="14dp">
+
+                        <TextView
+                            android:id="@+id/tvGuideSource"
+                            style="@style/TextAppearance.Somalia.Body"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            tools:text="Source: FCDO travel advice" />
+
+                        <TextView
+                            android:id="@+id/tvGuideSourceNote"
+                            style="@style/TextAppearance.Somalia.Caption"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="@string/guide_detail_verify_note" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

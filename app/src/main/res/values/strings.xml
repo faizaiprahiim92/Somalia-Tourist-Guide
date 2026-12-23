@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Somalia Tourist Guide</string>
+    <string name="app_tagline">Discover the Horn of Africa</string>
+
+    <!-- General Navigation & Actions -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_places">Places &amp; Stays</string>
+    <string name="nav_planner">Planner</string>
+
+    <!-- App Titles & Taglines -->
+    <string name="welcome_title">Discover the Horn of Africa</string>
+    <string name="welcome_subtitle">Experience luxury beaches, ancient history, rich culture and warm hospitality of Somalia.</string>
+    <string name="welcome_brand">Somalia Tourist Guide</string>
+    <string name="welcome_hero_tagline">Coastlines, mountains and heritage — thoughtfully curated.</string>
+    <string name="welcome_feature_directory">Sourced places and stays</string>
+    <string name="welcome_feature_guest">No account needed</string>
+    <string name="welcome_feature_offline">Language and favorites on device</string>
+    <string name="home_hero_title">Unveil Somalia’s Hidden Gems</string>
+    <string name="home_section_featured">Featured Destinations</string>
+    <string name="home_section_categories">Popular Categories</string>
+    <string name="home_section_experiences">Recommended Experiences</string>
+    <string name="home_section_hotels">Top Luxury Hotels</string>
+    <string name="home_around_title">Around Mogadishu</string>
+
+    <!-- Search -->
+    <string name="search_hint_default">Search destinations, beaches, hotels…</string>
+    <string name="search_recent">Recent Searches</string>
+
+    <!-- Verification & Safety Badges -->
+    <string name="status_verified">Verified</string>
+    <string name="status_needs_review">Needs Review</string>
+    <string name="status_unavailable">Temporarily Unavailable</string>
+    <string name="status_safety_warning">Safety Notice</string>
+
+    <!-- Categories -->
+    <string name="category_all">All places</string>
+    <string name="category_beaches">Beaches</string>
+    <string name="category_nature">Nature &amp; Parks</string>
+    <string name="category_mountains">Mountains &amp; Waterfalls</string>
+    <string name="category_history">Historical Sites</string>
+    <string name="category_culture">Cultural Experiences</string>
+    <string name="category_wildlife">Wildlife</string>
+    <string name="category_restaurants">Restaurants</string>
+    <string name="category_cafes">Coffee Shops</string>
+    <string name="category_desserts">Sweets &amp; Desserts</string>
+    <string name="category_hotels">Hotels &amp; Resorts</string>
+    <string name="category_shopping">Shopping &amp; Markets</string>
+    <string name="category_transport">Transportation</string>
+    <string name="category_activities">Activities</string>
+    <string name="category_emergency">Emergency &amp; Safety</string>
+    <string name="category_guide">Travel Guide</string>
+
+    <!-- Language Selector -->
+    <string name="select_language">Select Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_somali">Soomaali</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="language_apply">Apply language</string>
+    <string name="language_changed">Language updated</string>
+
+    <!-- Buttons & generic actions -->
+    <string name="btn_explore_now">Explore Now</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_view_all">View All</string>
+    <string name="btn_directions">Get Directions</string>
+    <string name="btn_save_favorite">Save to Favorites</string>
+    <string name="action_open">Open</string>
+    <string name="action_see_details">See details</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_add">Add</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_search">Search</string>
+    <string name="action_back">Back</string>
+
+    <!-- Home -->
+    <string name="home_greeting_overline">Somalia Tourist Guide</string>
+    <string name="home_greeting_title">Where will Somalia take you?</string>
+    <string name="home_greeting_subtitle">Curated coasts, mountains and heritage — designed for the curious traveller.</string>
+    <string name="home_notice_title">Travel with confidence</string>
+    <string name="home_notice_body">Somalia rewards curious travellers. Travel with a local guide, respect local customs, and check regional advisories before you go.</string>
+    <string name="home_notice_dismiss">Got it</string>
+    <string name="home_curated_over">Curated for you</string>
+    <string name="section_featured">Featured escapes</string>
+    <string name="section_popular">Popular destinations</string>
+    <string name="section_categories">Explore by category</string>
+    <string name="section_experiences">Recommended experiences</string>
+    <string name="section_nearby">Nearby places</string>
+    <string name="section_culture">Cultural highlights</string>
+    <string name="section_stays">Stays &amp; dining</string>
+    <string name="home_stays_title">Hotels &amp; guesthouses</string>
+    <string name="home_stays_body">Sourced contacts; details pending verification.</string>
+    <string name="home_dining_title">Taste of Somalia</string>
+    <string name="home_dining_body">Spiced rice, fresh seafood and sweet tea.</string>
+    <string name="home_culture_title">Laas Geel rock art</string>
+    <string name="home_culture_body">One of the Horn of Africa’s oldest painted shelters.</string>
+    <string name="home_places_count">%1$d places</string>
+    <string name="map_count">%1$d pins</string>
+    <string name="home_curated_note">Curated with care in Somalia</string>
+    <string name="home_loading">Curating your journey…</string>
+    <string name="home_error_title">Couldn’t load places</string>
+    <string name="home_error_body">Please check your connection and try again.</string>
+    <string name="home_empty_title">Nothing here yet</string>
+    <string name="home_empty_body">Try another category or search for a place.</string>
+    <string name="home_photo_credits">Photo credits</string>
+    <string name="home_credits_body">Photography is licensed from Wikimedia Commons contributors. Destination pages list each photographer and licence.</string>
+    <string name="home_distance_away">%1$s km away</string>
+    <string name="home_see_all_places">See all places</string>
+
+    <!-- Explore -->
+    <string name="explore_title">Explore Somalia</string>
+    <string name="explore_subtitle">Beaches, mountains, heritage and hospitality.</string>
+    <string name="explore_search_hint">Search places, regions…</string>
+    <string name="explore_filter_all">All</string>
+    <string name="explore_sort_popular">Popular</string>
+    <string name="explore_sort_rating">Top rated</string>
+    <string name="explore_sort_nearest">Nearby</string>
+    <string name="explore_results_count">%1$d places</string>
+    <string name="explore_empty_title">No places match</string>
+    <string name="explore_empty_body">Try a different category or search term.</string>
+    <string name="explore_category_results">%1$s</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Search destinations, beaches, hotels…</string>
+    <string name="search_empty_title">No results</string>
+    <string name="search_empty_body">Try a different name, city or category.</string>
+    <string name="search_recent_clear">Clear</string>
+    <string name="search_suggestion_title">Popular searches</string>
+    <string name="search_result_count">%1$d results</string>
+
+    <!-- Destination details -->
+    <string name="details_about">About</string>
+    <string name="details_location">Location</string>
+    <string name="details_activities">Activities</string>
+    <string name="details_tips">Travel tips</string>
+    <string name="details_safety">Safety</string>
+    <string name="details_related">Related destinations</string>
+    <string name="details_gallery">Gallery</string>
+    <string name="details_photo_credit">Photo: %1$s</string>
+    <string name="details_source">Source: %1$s</string>
+    <string name="details_open_maps">Open in Maps</string>
+    <string name="details_share_text">Discover %1$s in Somalia.</string>
+    <string name="details_added_favorite">Saved to favorites</string>
+    <string name="details_removed_favorite">Removed from favorites</string>
+    <string name="details_added_planner">Added to your planner</string>
+    <string name="details_removed_planner">Removed from your planner</string>
+    <string name="details_gallery_of">%1$d / %2$d</string>
+    <string name="details_verified_title">Verified destination</string>
+    <string name="details_needs_review_title">Details pending verification</string>
+    <string name="details_unavailable_title">Temporarily unavailable</string>
+    <string name="details_warning_title">Travel advisory in effect</string>
+    <string name="details_no_description">A detailed description is being curated.</string>
+    <string name="details_no_activities">Guided experiences are being curated.</string>
+    <string name="details_no_tips">Local guidance is recommended.</string>
+    <string name="details_no_safety">Travel with a local guide and check regional advisories.</string>
+    <string name="details_no_related">More places are on the way.</string>
+    <string name="details_rating_reviews">%1$s · %2$d reviews</string>
+    <string name="details_coordinates">%1$s, %2$s</string>
+    <string name="details_location_line">%1$s, %2$s · %3$s</string>
+    <string name="details_source_default">Somalia tourism editorial</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Saved places</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_body">Tap the heart on any place to save it here.</string>
+    <string name="favorites_count">%1$d saved</string>
+
+    <!-- Planner -->
+    <string name="planner_title">Travel planner</string>
+    <string name="planner_subtitle">A curated three-day route to start your journey.</string>
+    <string name="planner_empty_title">Your itinerary is empty</string>
+    <string name="planner_empty_body">Open any destination and add it to your planner.</string>
+    <string name="planner_day">Day %1$d</string>
+    <string name="planner_total_stops">%1$d stops</string>
+    <string name="planner_remove">Remove</string>
+    <string name="planner_added">Added to your planner</string>
+    <string name="planner_removed">Removed from your planner</string>
+    <string name="planner_add_hint">Add places</string>
+
+    <!-- Map -->
+    <string name="map_title">Interactive map</string>
+    <string name="map_subtitle">Tap a pin to preview a place.</string>
+    <string name="map_no_key_title">Map needs a Google Maps API key</string>
+    <string name="map_no_key_body">Add your key to enable the live map. Meanwhile, explore the curated places below.</string>
+    <string name="map_locate">Center on Mogadishu</string>
+    <string name="map_open_list">Open list</string>
+    <string name="map_api_key_hint">Add the key in local.properties and manifest meta-data.</string>
+    <string name="map_attribution">© OpenStreetMap contributors</string>
+    <string name="map_search_hint">Search places and stays</string>
+    <string name="map_list_title">In this view</string>
+    <string name="map_filter_all">All</string>
+    <string name="map_filter_places">Places</string>
+    <string name="map_filter_stays">Stays</string>
+    <string name="map_type_place">Place</string>
+    <string name="map_type_stay">Stay</string>
+    <string name="map_marker_open">Open details</string>
+    <string name="cd_map_entry">Map list entry</string>
+
+    <!-- Settings -->
+    <string name="settings_subtitle">Make the guide yours.</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_about">About the guide</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_credits">Photo credits</string>
+    <string name="settings_about_body">A curated travel guide to Somalia’s coast, mountains and heritage. Built with respect for local communities and official sources.</string>
+    <string name="settings_clear_cache">Clear image cache</string>
+    <string name="settings_cache_cleared">Image cache cleared</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_overline">Your guide</string>
+    <string name="settings_guest_title">Browsing as a guest</string>
+    <string name="settings_guest_body">No account needed. Your saved places, language and theme stay on this device.</string>
+    <string name="settings_local_note">Somalia Tourist Guide · offline-first directory</string>
+
+    <!-- Hotels & Places Directory -->
+    <string name="places_overline">Directory</string>
+    <string name="places_title">Places &amp; Stays</string>
+    <string name="places_subtitle">Sourced stays, restaurants and cafes across Somalia. Confirm details directly with each place.</string>
+    <string name="places_search_hint">Search stays, dining, cities, districts</string>
+    <string name="places_all_regions">All regions</string>
+    <string name="places_all_cities">All cities</string>
+    <string name="places_all_districts">All districts</string>
+    <string name="places_filter_all">All</string>
+    <string name="places_filter_stays">Stays</string>
+    <string name="places_filter_restaurants">Restaurants</string>
+    <string name="places_filter_cafes">Cafes</string>
+    <string name="places_empty">No places match these filters yet. Try another category, region or clear the search.</string>
+    <string name="hotel_view_details">View details</string>
+    <string name="hotel_directory_label">Hotel directory</string>
+    <string name="hotel_about">About this stay</string>
+    <string name="hotel_facilities">Facilities</string>
+    <string name="hotel_facilities_not_listed">Facilities not listed</string>
+    <string name="hotel_contact">Contact</string>
+    <string name="hotel_call">Call</string>
+    <string name="hotel_website">Website</string>
+    <string name="hotel_email">Email</string>
+    <string name="hotel_open_map">Open map</string>
+    <string name="hotel_photo_pending">Photo pending verification</string>
+    <string name="hotel_source_label">Source: %1$s</string>
+    <string name="hotel_source_unknown">Source not listed</string>
+    <string name="hotel_last_updated">Directory updated %1$s</string>
+    <string name="hotel_verify_note">This is a sourced directory entry, not a booking listing. Confirm availability, rates and services directly with the hotel.</string>
+    <string name="cd_hotel_photo">Hotel photograph</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="error_no_app">No app available for this action</string>
+
+    <plurals name="places_count">
+        <item quantity="one">%1$d stay in the directory</item>
+        <item quantity="other">%1$d stays in the directory</item>
+    </plurals>
+
+    <!-- Content descriptions -->
+    <string name="cd_search">Search destinations</string>
+    <string name="cd_notifications">Travel advisory</string>
+    <string name="cd_change_language">Change language</string>
+    <string name="cd_favorite_save">Save to favorites</string>
+    <string name="cd_favorite_remove">Remove from favorites</string>
+    <string name="cd_featured_photo">Featured destination photograph</string>
+    <string name="cd_place_photo">Destination photograph</string>
+    <string name="cd_previous">Previous</string>
+    <string name="cd_next">Next</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_share">Share this place</string>
+    <string name="cd_open_maps">Open location in maps</string>
+    <string name="cd_category_icon">Category icon</string>
+    <!-- City guide -->
+    <string name="city_details_overline">City guide</string>
+    <string name="city_region_label">%1$s Region</string>
+    <string name="city_about">About</string>
+    <string name="city_best_places">Best places to visit</string>
+    <string name="city_hotels">Hotels</string>
+    <string name="city_restaurants">Restaurants</string>
+    <string name="city_cafes">Coffee shops</string>
+    <string name="city_map">City map</string>
+    <string name="city_coordinates">Coordinates</string>
+    <string name="city_view_all">View all</string>
+    <string name="city_open_map">Open in Google Maps</string>
+    <string name="city_no_places">No verified places are recorded for this city yet.</string>
+    <string name="city_no_hotels">No verified hotels are recorded for this city yet.</string>
+    <string name="city_no_venues">Restaurant and cafe records are still being verified for this city.</string>
+    <string name="city_directory_note">Bundled records are limited to sourced entries that still require field review.</string>
+    <string name="city_overview_capital">%1$s is the administrative centre of %2$s region.</string>
+    <string name="city_overview_coastal">%1$s is a coastal settlement in %2$s region.</string>
+    <string name="city_overview_city">%1$s is a city in %2$s region.</string>
+    <string name="city_map_missing">Map coordinates are not available for this city.</string>
+    <string name="city_safety">Safety</string>
+    <string name="city_safety_none">No active safety note is bundled for this city.</string>
+    <string name="city_explore">Explore this city</string>
+    <string name="city_select_hint">Choose a region and city to open its guide.</string>
+    <string name="city_place_count">%1$d places</string>
+    <string name="city_hotel_count">%1$d hotels</string>
+    <string name="city_venue_count">%1$d food and coffee venues</string>
+    <string name="city_no_directory_data">Directory records for this city have not been verified yet.</string>
+    <string name="city_district_count">%1$d recorded districts</string>
+    <string name="city_district_count_one">%1$d recorded district</string>
+    <string name="city_not_found">City not found.</string>
+    <string name="places_discover_city">Open city guide</string>
+    <string name="places_food_title">Food and coffee</string>
+    <string name="places_food_empty">No verified restaurant or cafe records are bundled. This directory is ready for sourced Firestore data.</string>
+    <string name="places_city_hint">Select a city above to open neighbourhood, hotel, food, and map details.</string>
+    <string name="settings_data_source">Tourism data</string>
+    <string name="settings_data_online">Firestore configured. Remote catalogue sync is available.</string>
+    <string name="settings_data_offline">Bundled sourced data is active. Add google-services.json to enable Firestore sync.</string>
+    <string name="settings_data_counts">%1$d regions · %2$d cities · %3$d districts</string>
+    <string name="image_credits_title">Photo credits</string>
+    <string name="image_credits_summary">%1$d sourced images</string>
+    <string name="image_credits_none">No verified photographs are attached.</string>
+    <string name="venue_category_restaurant">Restaurant</string>
+    <string name="venue_category_cafe">Cafe</string>
+    <string name="venue_category_bakery">Bakery</string>
+    <string name="venue_category_dessert">Dessert</string>
+    <string name="venue_directory_label">Food &amp; coffee directory</string>
+    <string name="venue_cuisine">Cuisine</string>
+    <string name="venue_address">Address</string>
+    <string name="venue_photo_pending">Photo pending verification</string>
+    <string name="venue_verify_note">This is a sourced directory entry, not a booking or review listing. Confirm opening hours and contact details directly with the venue.</string>
+    <string name="cd_venue_photo">Venue photograph</string>
+    <string name="verification_note">Field review is required before a record is labelled verified.</string>
+    <string name="venue_no_location">No verified coordinates are stored for this venue.</string>
+    <string name="cities_filter">Cities</string>
+    <string name="cities_title">Cities of Somalia</string>
+    <string name="cities_results">%1$d cities</string>
+    <string name="cities_empty_title">No cities match</string>
+    <string name="cities_empty_body">Try a different region or city name.</string>
+    <string name="city_type_capital">Regional capital</string>
+    <string name="city_type_city">City</string>
+    <string name="city_type_coastal">Coastal town</string>
+    <string name="city_type_town">Town</string>
+    <string name="city_district_short">%1$d districts</string>
+    <string name="city_card_meta">%1$s · %2$s</string>
+    <string name="label_value_format">%1$s: %2$s</string>
+    <string name="city_open_guide">Open city guide</string>
+
+    <!-- Food and dining -->
+    <string name="food_title">Restaurants, Cafes &amp; Desserts</string>
+    <string name="food_subtitle">Sourced places to eat, drink and enjoy sweets</string>
+    <string name="food_search_hint">Search food, cuisine or city</string>
+    <string name="food_filter_all">All</string>
+    <string name="food_results_count">%1$d places</string>
+    <string name="food_empty_title">No places match</string>
+    <string name="food_empty_body">Try another food category or search term.</string>
+    <string name="venue_category_ice_cream">Ice cream</string>
+    <string name="venue_category_traditional">Traditional</string>
+    <string name="venue_category_fine_dining">Fine dining</string>
+    <string name="food_open_directory">Open Food &amp; Dining</string>
+
+    <!-- Guide directory -->
+    <string name="guide_overline">Sourced directory</string>
+    <string name="home_guides_overline">Sourced directories</string>
+    <string name="home_guides_title">Practical guides</string>
+    <string name="guide_open">Open guide</string>
+    <string name="guide_culture_title">Culture</string>
+    <string name="guide_culture_subtitle">Heritage sites, museums, poetry, music and living traditions.</string>
+    <string name="guide_shopping_title">Shopping</string>
+    <string name="guide_shopping_subtitle">Markets, malls and supermarkets with sourced contact details.</string>
+    <string name="guide_travel_title">Travel &amp; Tourism</string>
+    <string name="guide_travel_subtitle">Agencies, guides, tours and official travel advice.</string>
+    <string name="guide_emergency_title">Emergency</string>
+    <string name="guide_emergency_subtitle">Published emergency contacts; verify locally before calling.</string>
+    <string name="guide_emergency_warning">Emergency numbers conflict between sources and may not connect. Confirm locally before an emergency. In immediate danger, call a working number and state your location clearly.</string>
+    <string name="guide_search_hint">Search these guides</string>
+    <string name="guide_filter_all">All</string>
+    <string name="guide_results_count">%1$d entries</string>
+    <string name="guide_empty_title">No guide entries match</string>
+    <string name="guide_empty_body">Try another category or search term.</string>
+    <string name="guide_detail_about">About</string>
+    <string name="guide_detail_contact">Contact</string>
+    <string name="guide_detail_source">Source</string>
+    <string name="guide_source_label">Source: %1$s</string>
+    <string name="guide_linked_destination">Linked destination guide</string>
+    <string name="guide_detail_phone">Phone</string>
+    <string name="guide_detail_email">Email</string>
+    <string name="guide_detail_website">Website</string>
+    <string name="guide_detail_address">Address</string>
+    <string name="guide_detail_call">Call</string>
+    <string name="guide_detail_open_website">Open website</string>
+    <string name="guide_detail_open_destination">Open destination guide</string>
+    <string name="guide_detail_verify_note">This is a sourced directory entry. Confirm opening times, contact details and services directly before relying on it.</string>
+    <string name="guide_detail_call_confirm">Your dialler will open first so you can review the number.</string>
+    <string name="guide_detail_no_phone">No published phone number is stored for this entry.</string>
+    <string name="guide_detail_no_contact">No verified contact details are stored for this entry.</string>
+    <string name="guide_detail_no_source">Source link not listed.</string>
+    <string name="guide_detail_share_text">Discover %1$s in Somalia.</string>
+    <string name="guide_detail_map">Open map</string>
+    <string name="guide_photo_pending">Photo pending verification</string>
+    <string name="guide_share">Share this entry</string>
+    <string name="guide_call_number">Call %1$s</string>
+    <string name="guide_category_heritage">Heritage</string>
+    <string name="guide_category_museum">Museum</string>
+    <string name="guide_category_tradition">Tradition</string>
+    <string name="guide_category_food_culture">Food culture</string>
+    <string name="guide_category_music">Music</string>
+    <string name="guide_category_craft">Craft</string>
+    <string name="guide_category_festival">Festival</string>
+    <string name="guide_category_market">Market</string>
+    <string name="guide_category_mall">Mall</string>
+    <string name="guide_category_supermarket">Supermarket</string>
+    <string name="guide_category_agency">Travel agency</string>
+    <string name="guide_category_tour_operator">Tour operator</string>
+    <string name="guide_category_advisory">Travel advice</string>
+    <string name="guide_category_police">Police</string>
+    <string name="guide_category_ambulance">Ambulance</string>
+    <string name="guide_category_fire">Fire</string>
+    <string name="guide_category_relief">Relief</string>
+    <string name="guide_category_office">Office</string>
+    <string name="guide_category_embassy">Embassy Assistance</string>
+    <string name="cd_guide_photo">Guide photograph</string>
+    <string name="details_tap_gallery">Tap photo to view gallery</string>
+</resources>

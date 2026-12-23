@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hagaha Dalxiiska Soomaaliya</string>
+    <string name="app_tagline">Soo ogow Geeska Afrika</string>
+
+    <!-- General Navigation & Actions -->
+    <string name="nav_home">Hoyga</string>
+    <string name="nav_explore">Baar</string>
+    <string name="nav_categories">Qaybaha</string>
+    <string name="nav_map">Khariidadda</string>
+    <string name="nav_favorites">Ilaashan</string>
+    <string name="nav_settings">Habaynta</string>
+    <string name="nav_places">Goobaha &amp; Huteelada</string>
+    <string name="nav_planner">Qorsheeyaha</string>
+
+    <!-- App Titles & Taglines -->
+    <string name="welcome_title">Soo ogow Geeska Afrika</string>
+    <string name="welcome_subtitle">La soo khibrad xeebaha quruxda badan, taariikhda qadiimiga ah, dhaqanka hodanka ah iyo soo dhaweynta diiran ee Soomaaliya.</string>
+    <string name="welcome_brand">Hagaha Dalxiiska Soomaaliya</string>
+    <string name="welcome_hero_tagline">Xeebaha, buuraha iyo dhaxalka - si taxadar leh loo xushay.</string>
+    <string name="welcome_feature_directory">Goobo iyo hoy la xaqiijiyay</string>
+    <string name="welcome_feature_guest">Akoon looma baahna</string>
+    <string name="welcome_feature_offline">Luqadda iyo ilaashada qalabka</string>
+    <string name="home_hero_title">Soo bandhig quruxda qarsoon ee Soomaaliya</string>
+    <string name="home_section_featured">Goobaha la xushay</string>
+    <string name="home_section_categories">Qaybaha caanka ah</string>
+    <string name="home_section_experiences">Khibrado la taliyay</string>
+    <string name="home_section_hotels">Hoteellada ugu sareeya</string>
+    <string name="home_around_title">Agagaarka Muqdisho</string>
+
+    <!-- Search -->
+    <string name="search_hint_default">Raadi goobo, xeebaha, hoteello…</string>
+    <string name="search_recent">Raadinta u dambeysay</string>
+
+    <!-- Verification & Safety Badges -->
+    <string name="status_verified">La xaqiijiyay</string>
+    <string name="status_needs_review">U baahan dib-u-eegis</string>
+    <string name="status_unavailable">Si ku meel gaar ah looma heli karo</string>
+    <string name="status_safety_warning">Ogeysiis nabadgelyo</string>
+
+    <!-- Categories -->
+    <string name="category_all">Dhammaan goobaha</string>
+    <string name="category_beaches">Xeebaha</string>
+    <string name="category_nature">Dabeecadda &amp; Beero</string>
+    <string name="category_mountains">Buuraha &amp; Biyo-dhaca</string>
+    <string name="category_history">Goobaha taariikhiga ah</string>
+    <string name="category_culture">Khibradaha dhaqameed</string>
+    <string name="category_wildlife">Duunyada</string>
+    <string name="category_restaurants">Makhaayadaha</string>
+    <string name="category_cafes">Kafateeriyada</string>
+    <string name="category_desserts">Macmacaan &amp; Dulce</string>
+    <string name="category_hotels">Hoteello &amp; Resort</string>
+    <string name="category_shopping">Suuqyada &amp; Wax iibsiga</string>
+    <string name="category_transport">Gaadiidka</string>
+    <string name="category_activities">Hawlaha</string>
+    <string name="category_emergency">Gurmad &amp; Nabadgelyo</string>
+    <string name="category_guide">Hagaha safarka</string>
+
+    <!-- Language Selector -->
+    <string name="select_language">Dooro luqadda</string>
+    <string name="lang_english">English</string>
+    <string name="lang_somali">Soomaali</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="language_apply">Codso luqadda</string>
+    <string name="language_changed">Luqadda waa la cusboonaysiiyay</string>
+
+    <!-- Buttons & generic actions -->
+    <string name="btn_explore_now">Baar hadda</string>
+    <string name="btn_get_started">Bilaaw</string>
+    <string name="btn_view_all">Eeg dhammaan</string>
+    <string name="btn_directions">Hel tilmaamo</string>
+    <string name="btn_save_favorite">Ku kaydi ilaashan</string>
+    <string name="action_open">Fur</string>
+    <string name="action_see_details">Eeg faahfaahin</string>
+    <string name="action_retry">Isku day mar kale</string>
+    <string name="action_close">Xir</string>
+    <string name="action_clear">Nadiifi</string>
+    <string name="action_apply">Codso</string>
+    <string name="action_add">Kudar</string>
+    <string name="action_remove">Ka saar</string>
+    <string name="action_share">Wadaag</string>
+    <string name="action_save">Kaydi</string>
+    <string name="action_saved">La kaydiyay</string>
+    <string name="action_search">Raadi</string>
+    <string name="action_back">Dib u noqo</string>
+
+    <!-- Home -->
+    <string name="home_greeting_overline">Hagaha Dalxiiska Soomaaliya</string>
+    <string name="home_greeting_title">Xaggee Soomaaliya ku geeynaysaa?</string>
+    <string name="home_greeting_subtitle">Xeebo, buuro iyo hidde la xushay — loogu talagalay safarka xiisaha leh.</string>
+    <string name="home_notice_title">Safar kalsooni leh</string>
+    <string name="home_notice_body">Soomaaliya waxay abaalmarisaa safarka xiisaha leh. La safar hage maxalli ah, ixtiraam caadooyinka, oo hubi digniinaha gobolka ka hor safarka.</string>
+    <string name="home_notice_dismiss">Waan fahmay</string>
+    <string name="home_curated_over">Loogu xushay adiga</string>
+    <string name="section_featured">Baxsadyo la xushay</string>
+    <string name="section_popular">Goobaha caanka ah</string>
+    <string name="section_categories">Ku baar qaybaha</string>
+    <string name="section_experiences">Khibrado la taliyay</string>
+    <string name="section_nearby">Goobo dhow</string>
+    <string name="section_culture">Muuqaallo dhaqameed</string>
+    <string name="section_stays">Hoy &amp; cunto</string>
+    <string name="home_stays_title">Huteello &amp; guryo marti</string>
+    <string name="home_stays_body">Xiriirro la helay; faahfaahinta wali waa la xaqiijinayaa.</string>
+    <string name="home_dining_title">Dhadhanka Soomaaliya</string>
+    <string name="home_dining_body">Bariis xawaash leh, kalluun cusub iyo shaah macaan.</string>
+    <string name="home_culture_title">Farshaxanka dhagaxa Laas Geel</string>
+    <string name="home_culture_body">Mid ka mid ah hoyada farshaxan ee ugu qadiimsan Geeska Afrika.</string>
+    <string name="home_places_count">%1$d goobo</string>
+    <string name="map_count">%1$d calaamadood</string>
+    <string name="home_curated_note">Si taxadar leh loogu xushay Soomaaliya</string>
+    <string name="home_loading">Safarkaaga ayaa la diyaarinayaa…</string>
+    <string name="home_error_title">Goobaha lama soo dejin karin</string>
+    <string name="home_error_body">Fadlan hubi xiriirka internetka oo isku day mar kale.</string>
+    <string name="home_empty_title">Halkan waxba ma yaal</string>
+    <string name="home_empty_body">Isku day qayb kale ama raadi goob.</string>
+    <string name="home_photo_credits">Amaanaha sawirrada</string>
+    <string name="home_credits_body">Sawirrada waxaa laga soo qaatay Wikimedia Commons. Bogga goob kastaa waxay sheegtaa sawirqaadaha iyo laysanka.</string>
+    <string name="home_distance_away">%1$s km u jirta</string>
+    <string name="home_see_all_places">Eeg dhammaan goobaha</string>
+
+    <!-- Explore -->
+    <string name="explore_title">Baar Soomaaliya</string>
+    <string name="explore_subtitle">Xeebo, buuro, hidde iyo soo dhaweyn.</string>
+    <string name="explore_search_hint">Raadi goobo, gobolo…</string>
+    <string name="explore_filter_all">Dhammaan</string>
+    <string name="explore_sort_popular">Caan</string>
+    <string name="explore_sort_rating">Sare u qiimeysan</string>
+    <string name="explore_sort_nearest">Dhow</string>
+    <string name="explore_results_count">%1$d goobo</string>
+    <string name="explore_empty_title">Ma jiraan goobo u dhigma</string>
+    <string name="explore_empty_body">Isku day qayb ama erey raadin kale.</string>
+    <string name="explore_category_results">%1$s</string>
+
+    <!-- Search -->
+    <string name="search_title">Raadi</string>
+    <string name="search_placeholder">Raadi goobo, xeebo, hoteello…</string>
+    <string name="search_empty_title">Natiijo ma jirto</string>
+    <string name="search_empty_body">Isku day magac, magaalo ama qayb kale.</string>
+    <string name="search_recent_clear">Nadiifi</string>
+    <string name="search_suggestion_title">Raadinta caanka ah</string>
+    <string name="search_result_count">%1$d natiijo</string>
+
+    <!-- Destination details -->
+    <string name="details_about">Ku saabsan</string>
+    <string name="details_location">Goobta</string>
+    <string name="details_activities">Hawlaha</string>
+    <string name="details_tips">Talooyin safar</string>
+    <string name="details_safety">Nabadgelyo</string>
+    <string name="details_related">Goobo la xiriira</string>
+    <string name="details_gallery">Sawirro</string>
+    <string name="details_photo_credit">Sawir: %1$s</string>
+    <string name="details_source">Ilo: %1$s</string>
+    <string name="details_open_maps">Ku fur Khariidadda</string>
+    <string name="details_share_text">Soo ogow %1$s ee Soomaaliya.</string>
+    <string name="details_added_favorite">Lagudaray ilaashan</string>
+    <string name="details_removed_favorite">Laga saaray ilaashan</string>
+    <string name="details_added_planner">Lagudaray qorsheeyaha</string>
+    <string name="details_removed_planner">Laga saaray qorsheeyaha</string>
+    <string name="details_gallery_of">%1$d / %2$d</string>
+    <string name="details_tap_gallery">Taabo sawirka si aad u aragto sawirrada</string>
+    <string name="details_verified_title">Goob la xaqiijiyay</string>
+    <string name="details_needs_review_title">Faahfaahin sugaya xaqiijin</string>
+    <string name="details_unavailable_title">Si ku meel gaar ah lama heli karo</string>
+    <string name="details_warning_title">Digniin safar ayaa jirta</string>
+    <string name="details_no_description">Sharaxaad faahfaahsan ayaa la diyaarinayaa.</string>
+    <string name="details_no_activities">Khibrado hage leh ayaa la diyaarinayaa.</string>
+    <string name="details_no_tips">Talo maxalli ah ayaa lagula talinayaa.</string>
+    <string name="details_no_safety">La safar hage maxalli ah oo hubi digniinaha gobolka.</string>
+    <string name="details_no_related">Goobo dheeraad ah ayaa soo socda.</string>
+    <string name="details_rating_reviews">%1$s · %2$d faallo</string>
+    <string name="details_coordinates">%1$s, %2$s</string>
+    <string name="details_location_line">%1$s, %2$s · %3$s</string>
+    <string name="details_source_default">Tifaftirka dalxiiska Soomaaliya</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Goobaha la kaydiyay</string>
+    <string name="favorites_empty_title">Weli ilaashan ma jirto</string>
+    <string name="favorites_empty_body">Taabo wadnaha goob kasta si aad halkan ugu kaydiso.</string>
+    <string name="favorites_count">%1$d la kaydiyay</string>
+
+    <!-- Planner -->
+    <string name="planner_title">Qorsheeyaha safarka</string>
+    <string name="planner_subtitle">Waddo saddex maalmood ah oo la xushay oo safarkaaga ka bilowdo.</string>
+    <string name="planner_empty_title">Qorshahaaga waa madhan</string>
+    <string name="planner_empty_body">Fur goob kasta oo ku dar qorsheeyahaaga.</string>
+    <string name="planner_day">Maalin %1$d</string>
+    <string name="planner_total_stops">%1$d joog</string>
+    <string name="planner_remove">Ka saar</string>
+    <string name="planner_added">Lagudaray qorsheeyaha</string>
+    <string name="planner_removed">Laga saaray qorsheeyaha</string>
+    <string name="planner_add_hint">Kudar goobo</string>
+
+    <!-- Map -->
+    <string name="map_title">Khariidad is-dhexgal</string>
+    <string name="map_subtitle">Taabo biin si aad u aragto goob.</string>
+    <string name="map_no_key_title">Khariidadda waxay u baahan tahay fure Google Maps API</string>
+    <string name="map_no_key_body">Kudar furaha si khariidadda tooska ah u shaqeyso. Dhanka kale, baar goobaha la xushay hoos.</string>
+    <string name="map_locate">Ku dhexeeyo Muqdisho</string>
+    <string name="map_open_list">Fur liiska</string>
+    <string name="map_api_key_hint">Kudar furaha local.properties iyo manifest meta-data.</string>
+    <string name="map_attribution">© Wax ku biiriyeyaasha OpenStreetMap</string>
+    <string name="map_search_hint">Raadi goobo iyo hoyo</string>
+    <string name="map_list_title">Muuqaalkan</string>
+    <string name="map_filter_all">Dhammaan</string>
+    <string name="map_filter_places">Goobaha</string>
+    <string name="map_filter_stays">Hoyga</string>
+    <string name="map_type_place">Goob</string>
+    <string name="map_type_stay">Hoy</string>
+    <string name="map_marker_open">Fur faahfaahinta</string>
+    <string name="cd_map_entry">Gelitaanka liiska khariidadda</string>
+
+    <!-- Settings -->
+    <string name="settings_subtitle">Habee hagaha sida aad rabto.</string>
+    <string name="settings_language">Luqadda</string>
+    <string name="settings_theme">Muuqaal</string>
+    <string name="settings_theme_system">Nidaamka caadiga ah</string>
+    <string name="settings_theme_light">Iftiin</string>
+    <string name="settings_theme_dark">Mugdi</string>
+    <string name="settings_about">Ku saabsan hagaha</string>
+    <string name="settings_version">Nooca %1$s</string>
+    <string name="settings_credits">Amaanaha sawirrada</string>
+    <string name="settings_about_body">Hage safar oo la xushay oo ku saabsan xeebaha, buuraha iyo hidde ee Soomaaliya. Waxaa loo dhisay ixtiraam bulshooyinka maxalliga ah iyo ilo rasmi ah.</string>
+    <string name="settings_clear_cache">Nadiifi kaydka sawirrada</string>
+    <string name="settings_cache_cleared">Kaydka sawirrada waa la nadiifiyay</string>
+    <string name="settings_appearance">Muuqaal</string>
+    <string name="settings_overline">Hagahaaga</string>
+    <string name="settings_guest_title">Waxaad ku eegaysaa marti ahaan</string>
+    <string name="settings_guest_body">Akoon lama baahna. Goobaha aad kaydsatay, luqadda iyo muuqaalka waxay ku sii jiraan qalabkan.</string>
+    <string name="settings_local_note">Somalia Tourist Guide · liis offline ah</string>
+
+    <string name="places_overline">Liiska</string>
+    <string name="places_title">Goobaha &amp; Huteelada</string>
+    <string name="places_subtitle">Hoyo, makhaayado iyo kafeeyo laga helay ilo rasmi ah guud ahaan Soomaaliya. Xaqiiji faahfaahinta si toos ah goob kasta.</string>
+    <string name="places_search_hint">Raadi hoyo, cunto, magaalo, degmo</string>
+    <string name="places_all_regions">Dhammaan gobollada</string>
+    <string name="places_all_cities">Dhammaan magaalooyinka</string>
+    <string name="places_all_districts">Dhammaan degmooyinka</string>
+    <string name="places_filter_all">Dhammaan</string>
+    <string name="places_filter_stays">Hoyo</string>
+    <string name="places_filter_restaurants">Makhaayado</string>
+    <string name="places_filter_cafes">Kafeeyo</string>
+    <string name="places_empty">Ma jiraan goobo la mid ah shaandhayntan. Isku day qayb ama gobol kale, ama nadiifi raadinta.</string>
+    <string name="hotel_view_details">Arag faahfaahin</string>
+    <string name="hotel_directory_label">Liiska huteelada</string>
+    <string name="hotel_about">Ku saabsan hoygan</string>
+    <string name="hotel_facilities">Adeegyada</string>
+    <string name="hotel_facilities_not_listed">Adeegyada lama qorin</string>
+    <string name="hotel_contact">Xiriir</string>
+    <string name="hotel_call">Wac</string>
+    <string name="hotel_website">Websaydh</string>
+    <string name="hotel_email">Iimayl</string>
+    <string name="hotel_open_map">Fur khariidadda</string>
+    <string name="hotel_photo_pending">Sawirka waa la xaqiijinayaa</string>
+    <string name="hotel_source_label">Isha: %1$s</string>
+    <string name="hotel_source_unknown">Isha lama qorin</string>
+    <string name="hotel_last_updated">Liiska la cusboonaysiiyay %1$s</string>
+    <string name="hotel_verify_note">Kani waa liis laga soo xigtay ilo rasmi ah, ma aha liis boos-qabasho. Xaqiiji helitaanka, qiimaha iyo adeegyada si toos ah huteelka.</string>
+    <string name="cd_hotel_photo">Sawirka huteelka</string>
+    <string name="cd_clear_search">Nadiifi raadinta</string>
+    <string name="error_no_app">Ma jiro app loo helay ficilkan</string>
+
+    <plurals name="places_count">
+        <item quantity="one">%1$d hoy oo liiska ku jira</item>
+        <item quantity="other">%1$d hoyo oo liiska ku jira</item>
+    </plurals>
+
+    <!-- Content descriptions -->
+    <string name="cd_search">Raadi goobo</string>
+    <string name="cd_notifications">Digniin safar</string>
+    <string name="cd_change_language">Beddel luqadda</string>
+    <string name="cd_favorite_save">Ku kaydi ilaashan</string>
+    <string name="cd_favorite_remove">Ka saar ilaashan</string>
+    <string name="cd_featured_photo">Sawirka goobta la xushay</string>
+    <string name="cd_place_photo">Sawirka goobta</string>
+    <string name="cd_previous">Hore</string>
+    <string name="cd_next">Xiga</string>
+    <string name="cd_back">Dib</string>
+    <string name="cd_share">Wadaag goobtan</string>
+    <string name="cd_open_maps">Ku fur goobta khariidadda</string>
+    <string name="cd_category_icon">Astaanta qaybta</string>
+    <!-- City guide -->
+    <string name="city_details_overline">Hagaha magaalada</string>
+    <string name="city_region_label">Gobolka %1$s</string>
+    <string name="city_about">Ku saabsan</string>
+    <string name="city_best_places">Meelaha ugu fiican ee la booqdo</string>
+    <string name="city_hotels">Huteello</string>
+    <string name="city_restaurants">Makhaayado</string>
+    <string name="city_cafes">Kafeeyada</string>
+    <string name="city_map">Khariidadda magaalada</string>
+    <string name="city_coordinates">Isku-duwaha</string>
+    <string name="city_view_all">Eeg dhammaan</string>
+    <string name="city_open_map">Ku fur Google Maps</string>
+    <string name="city_no_places">Weli lama diiwaangelin meelo la hubiyay oo magaaladan ah.</string>
+    <string name="city_no_hotels">Weli lama diiwaangelin huteello la hubiyay oo magaaladan ah.</string>
+    <string name="city_no_venues">Diiwaanka makhaayadaha iyo kafeeyada magaaladan wali waa la hubinayaa.</string>
+    <string name="city_directory_note">Diiwaanka ku jira waa oo keliya xog la helay oo wali u baahan dib u eegis.</string>
+    <string name="city_overview_capital">%1$s waa xarunta maamulka gobolka %2$s.</string>
+    <string name="city_overview_coastal">%1$s waa degmo xeebta ku taal oo ka tirsan gobolka %2$s.</string>
+    <string name="city_overview_city">%1$s waa magaalo ku taal gobolka %2$s.</string>
+    <string name="city_map_missing">Dhibcaha khariidadda magaaladan lama helin.</string>
+    <string name="city_safety">Amniga</string>
+    <string name="city_safety_none">Ma jiro digniin ammaan oo firfircoon oo magaaladan ku saabsan.</string>
+    <string name="city_explore">Sahmi magaaladan</string>
+    <string name="city_select_hint">Dooro gobol iyo magaalo si aad u furto hagaha.</string>
+    <string name="city_place_count">%1$d meelo</string>
+    <string name="city_hotel_count">%1$d huteello</string>
+    <string name="city_venue_count">%1$d goob cunto iyo kafe</string>
+    <string name="city_no_directory_data">Diiwaanka magaaladan wali lama hubin.</string>
+    <string name="city_district_count">%1$d degmo oo diiwaangashan</string>
+    <string name="city_district_count_one">%1$d degmo oo diiwaangashan</string>
+    <string name="city_not_found">Magaalada lama helin.</string>
+    <string name="places_discover_city">Fur hagaha magaalada</string>
+    <string name="places_food_title">Cunto iyo kafe</string>
+    <string name="places_food_empty">Ma jiro diiwaan la hubiyay oo makhaayado ama kafeeyada ah. Diiwaanku wuxuu diyaar u yahay xog Firestore ah oo la helay.</string>
+    <string name="places_city_hint">Dooro magaalo korka si aad u furto xaafadaha, huteellada, cuntada, iyo khariidadda.</string>
+    <string name="settings_data_source">Xogta dalxiiska</string>
+    <string name="settings_data_online">Firestore waa la habayay. Xogta fog waa la heli karaa.</string>
+    <string name="settings_data_offline">Xogta leh ilo la helay oo ku jirta abka ayaa firfircoon. Ku dar google-services.json si Firestore loo hawlgeliyo.</string>
+    <string name="settings_data_counts">%1$d gobol · %2$d magaalo · %3$d degmo</string>
+    <string name="image_credits_title">Aqoonsiga sawirrada</string>
+    <string name="image_credits_summary">%1$d sawir oo la helay</string>
+    <string name="image_credits_none">Ma jiro sawir la hubiyay oo ku lifaaqan.</string>
+    <string name="venue_category_restaurant">Makhaayad</string>
+    <string name="venue_category_cafe">Kafe</string>
+    <string name="venue_category_bakery">Rooti lagu sameeyo</string>
+    <string name="venue_category_dessert">Macmacaan</string>
+    <string name="venue_directory_label">Liiska cunto iyo kafe</string>
+    <string name="venue_cuisine">Cunto</string>
+    <string name="venue_address">Cinwaan</string>
+    <string name="venue_photo_pending">Sawirka waa la xaqiijinayaa</string>
+    <string name="venue_verify_note">Kani waa liis laga soo xigtay ilo rasmi ah, ma aha liis boos-qabasho ama faallo. Xaqiiji saacadaha furitaanka iyo xiriirka si toos ah goobta.</string>
+    <string name="cd_venue_photo">Sawirka goobta cuntada</string>
+    <string name="verification_note">Dib u eegis ayaa loo baahan yahay ka hor inta aan diiwaan loo calaamadin la hubiyay.</string>
+    <string name="venue_no_location">Ma jiraan isku-duwayaal la hubiyay oo goobtan lagu kaydiyay.</string>
+    <string name="cities_filter">Magaalooyin</string>
+    <string name="cities_title">Magaalooyinka Soomaaliya</string>
+    <string name="cities_results">%1$d magaalo</string>
+    <string name="cities_empty_title">Ma jiraan magaalooyin ku habboon</string>
+    <string name="cities_empty_body">Isku day gobol ama magac magaalo kale.</string>
+    <string name="city_type_capital">Caasimadda gobolka</string>
+    <string name="city_type_city">Magaalo</string>
+    <string name="city_type_coastal">Degmo xeebeed</string>
+    <string name="city_type_town">Tuulo</string>
+    <string name="city_district_short">%1$d degmo</string>
+    <string name="city_card_meta">%1$s · %2$s</string>
+    <string name="label_value_format">%1$s: %2$s</string>
+    <string name="city_open_guide">Fur hagaha magaalada</string>
+
+    <!-- Food and dining -->
+    <string name="food_title">Maqaayadaha, Kafeeteriyada &amp; Macmacaanka</string>
+    <string name="food_subtitle">Goobo cunto, cabitaan iyo macmacaan oo ilo leh</string>
+    <string name="food_search_hint">Raadi cunto, nooc cunto ama magaalo</string>
+    <string name="food_filter_all">Dhammaan</string>
+    <string name="food_results_count">%1$d goobo</string>
+    <string name="food_empty_title">Ma jiraan goobo la mid ah</string>
+    <string name="food_empty_body">Isku day qayb cunto ama eray raadin kale.</string>
+    <string name="venue_category_ice_cream">Jalaato</string>
+    <string name="venue_category_traditional">Cunto dhaqameed</string>
+    <string name="venue_category_fine_dining">Cunto heer sare</string>
+    <string name="food_open_directory">Fur Cunto &amp; Cabitaan</string>
+
+    <!-- Guide directory -->
+    <string name="guide_overline">Hage ilo leh</string>
+    <string name="home_guides_overline">Hagayaal ilo leh</string>
+    <string name="home_guides_title">Hagayaal wax ku ool ah</string>
+    <string name="guide_open">Fur hagaha</string>
+    <string name="guide_culture_title">Dhaqanka</string>
+    <string name="guide_culture_subtitle">Goobo dhaxal, matxafyo, gabay, muusig iyo dhaqan nool.</string>
+    <string name="guide_shopping_title">Wax iibsiga</string>
+    <string name="guide_shopping_subtitle">Suuqyo, mall iyo supermarket oo xiriir ilo leh.</string>
+    <string name="guide_travel_title">Safar &amp; Dalxiis</string>
+    <string name="guide_travel_subtitle">Wakaalado, hageyaal, safarro iyo talo rasmi ah.</string>
+    <string name="guide_emergency_title">Gargaar Degdeg ah</string>
+    <string name="guide_emergency_subtitle">Xiriiro degdeg oo la daabacay; maxalli ahaan xaqiiji ka hor wicitaanka.</string>
+    <string name="guide_emergency_warning">Lambarro degdeg ah ayaa ilo kala duwan ku kala duwan, lamana xirmi karaan. Xaqiiji maxalli ahaan ka hor xaalad degdeg ah. Haddii khatar degdeg ah jirto, wac lambar shaqeeya oo si cad u sheeg goobtaada.</string>
+    <string name="guide_search_hint">Raadi hagahan</string>
+    <string name="guide_filter_all">Dhammaan</string>
+    <string name="guide_results_count">%1$d diiwaan</string>
+    <string name="guide_empty_title">Ma jiraan diiwaanno la mid ah</string>
+    <string name="guide_empty_body">Isku day qayb ama eray raadin kale.</string>
+    <string name="guide_detail_about">Ku saabsan</string>
+    <string name="guide_detail_contact">Xiriir</string>
+    <string name="guide_detail_source">Ilo</string>
+    <string name="guide_source_label">Ilo: %1$s</string>
+    <string name="guide_linked_destination">Hagaha goobta la xiriira</string>
+    <string name="guide_detail_phone">Taleefan</string>
+    <string name="guide_detail_email">Iimayl</string>
+    <string name="guide_detail_website">Website</string>
+    <string name="guide_detail_address">Ciwaan</string>
+    <string name="guide_detail_call">Wac</string>
+    <string name="guide_detail_open_website">Fur website-ka</string>
+    <string name="guide_detail_open_destination">Fur hagaha goobta</string>
+    <string name="guide_detail_verify_note">Kani waa diiwaan ilo leh. Xaqiiji saacadaha furitaanka, xiriirka iyo adeegyada si toos ah ka hor inta aanad ku tiirsanaan.</string>
+    <string name="guide_detail_call_confirm">Wicitaanka ayaa marka hore furaya dialler-ka si aad u eegto lambarka.</string>
+    <string name="guide_detail_no_phone">Ma jiraan lambar taleefan la daabacay oo diiwaankan lagu kaydiyay.</string>
+    <string name="guide_detail_no_contact">Ma jiraan xiriir la hubiyay oo diiwaankan lagu kaydiyay.</string>
+    <string name="guide_detail_no_source">Xiriirka ilaha lama liisayo.</string>
+    <string name="guide_detail_share_text">Soo ogow %1$s ee Soomaaliya.</string>
+    <string name="guide_detail_map">Fur khariidadda</string>
+    <string name="guide_photo_pending">Sawir sugaya xaqiijin</string>
+    <string name="guide_share">La wadaag diiwaankan</string>
+    <string name="guide_call_number">Wac %1$s</string>
+    <string name="guide_category_heritage">Dhaxal</string>
+    <string name="guide_category_museum">Matxaf</string>
+    <string name="guide_category_tradition">Dhaqan</string>
+    <string name="guide_category_food_culture">Dhaqanka cuntada</string>
+    <string name="guide_category_music">Muusig</string>
+    <string name="guide_category_craft">Farshaxan</string>
+    <string name="guide_category_festival">Bandhig</string>
+    <string name="guide_category_market">Suuq</string>
+    <string name="guide_category_mall">Mall</string>
+    <string name="guide_category_supermarket">Supermarket</string>
+    <string name="guide_category_agency">Wakaalad safar</string>
+    <string name="guide_category_tour_operator">Maamule safarro</string>
+    <string name="guide_category_advisory">Talo safar</string>
+    <string name="guide_category_police">Booliis</string>
+    <string name="guide_category_ambulance">Ambalaas</string>
+    <string name="guide_category_fire">Dab</string>
+    <string name="guide_category_relief">Gargaar</string>
+    <string name="guide_category_office">Xafiis</string>
+    <string name="guide_category_embassy">Taageerada Safaaradaha</string>
+    <string name="cd_guide_photo">Sawirka hagaha</string>
+</resources>

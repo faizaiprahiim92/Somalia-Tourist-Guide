@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TextAppearance.Somalia.Display" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/text_size_display</item>
+        <item name="android:letterSpacing">-0.015</item>
+        <item name="android:lineSpacingMultiplier">1.02</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Hero" parent="TextAppearance.Somalia.Display">
+        <item name="android:textColor">@color/on_dark_primary</item>
+        <item name="android:textSize">@dimen/text_size_hero</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Title.OnDark" parent="TextAppearance.Somalia.Title">
+        <item name="android:textColor">@color/on_dark_primary</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.18</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Body.Muted" parent="TextAppearance.Somalia.Body">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Body.OnDark" parent="TextAppearance.Somalia.Body">
+        <item name="android:textColor">@color/on_dark_secondary</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Caption.OnDark" parent="TextAppearance.Somalia.Caption">
+        <item name="android:textColor">@color/on_dark_secondary</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Overline" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textColor">@color/accent_ocean</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.Overline.OnDark" parent="TextAppearance.Somalia.Overline">
+        <item name="android:textColor">@color/gold_soft</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.GoldAccent" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">@color/accent_ocean</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Widget.Somalia.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary_emerald</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">@dimen/radius_medium</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="Widget.Somalia.Button.Gold" parent="Widget.Somalia.Button.Primary">
+    </style>
+
+    <style name="Widget.Somalia.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary_emerald</item>
+        <item name="strokeWidth">1.2dp</item>
+        <item name="android:textColor">@color/primary_emerald</item>
+        <item name="cornerRadius">@dimen/radius_medium</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.Somalia.Button.Outlined.OnDark" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/gold_soft</item>
+        <item name="strokeWidth">1.2dp</item>
+        <item name="android:textColor">@color/on_dark_primary</item>
+        <item name="cornerRadius">@dimen/radius_medium</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.Somalia.Button.Ghost" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/accent_ocean</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style>
+
+    <style name="Widget.Somalia.Card.Luxury" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="cardCornerRadius">@dimen/radius_medium</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.Somalia.Card.Bare" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/transparent</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardCornerRadius">@dimen/radius_large</item>
+    </style>
+
+    <style name="Widget.Somalia.Card.Hero" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/primary_emerald_dark</item>
+        <item name="cardCornerRadius">@dimen/hero_radius</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.Somalia.Card.Photo" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="cardCornerRadius">@dimen/radius_medium</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.Somalia.SearchSurface" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="cardCornerRadius">@dimen/radius_medium</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.Somalia.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/primary_emerald_container</item>
+        <item name="android:width">@dimen/nav_indicator_size</item>
+        <item name="android:height">32dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Somalia.HeroImage" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">0dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+        <item name="cornerSizeBottomLeft">28dp</item>
+        <item name="cornerSizeBottomRight">28dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Somalia.Thumb" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/surface_card_light"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_large">
+
+    <!-- BottomSheet Header Bar -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/spacing_medium"
+        android:background="@color/surface_sand" />
+
+    <TextView
+        android:id="@+id/tvLanguageTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="@string/select_language"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgLanguageOptions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_medium">
+
+        <!-- English Option -->
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rbEnglish"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="@dimen/spacing_small"
+            android:background="@drawable/bg_category_tile"
+            android:buttonTint="@color/accent_gold"
+            android:paddingStart="@dimen/spacing_medium"
+            android:paddingEnd="@dimen/spacing_medium"
+            android:text="@string/lang_english"
+            android:textColor="@color/text_primary_light"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Somali Option -->
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rbSomali"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="@dimen/spacing_small"
+            android:background="@drawable/bg_category_tile"
+            android:buttonTint="@color/accent_gold"
+            android:paddingStart="@dimen/spacing_medium"
+            android:paddingEnd="@dimen/spacing_medium"
+            android:text="@string/lang_somali"
+            android:textColor="@color/text_primary_light"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Arabic Option -->
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rbArabic"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:background="@drawable/bg_category_tile"
+            android:buttonTint="@color/accent_gold"
+            android:paddingStart="@dimen/spacing_medium"
+            android:paddingEnd="@dimen/spacing_medium"
+            android:text="@string/lang_arabic"
+            android:textColor="@color/text_primary_light"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </RadioGroup>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnApplyLanguage"
+        style="@style/Widget.Somalia.Button.Gold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/language_apply" />
+
+</LinearLayout>

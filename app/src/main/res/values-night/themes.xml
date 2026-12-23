@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SomaliaTouristGuide" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_emerald</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_emerald_container</item>
+        <item name="colorOnPrimaryContainer">@color/primary_emerald_light</item>
+
+        <item name="colorSecondary">@color/accent_ocean</item>
+        <item name="colorOnSecondary">@color/background_charcoal_dark</item>
+        <item name="colorSecondaryContainer">@color/accent_ocean_light</item>
+        <item name="colorOnSecondaryContainer">@color/accent_ocean</item>
+        <item name="colorTertiary">@color/accent_gold</item>
+
+        <item name="android:windowBackground">@color/background_charcoal_dark</item>
+        <item name="colorSurface">@color/surface_card_dark</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_charcoal_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_dark</item>
+        <item name="colorSurfaceContainer">@color/surface_charcoal_dark</item>
+        <item name="colorSurfaceContainerLow">@color/surface_card_dark</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_card_dark</item>
+        <item name="colorOutline">@color/accent_gold_muted</item>
+        <item name="colorOutlineVariant">#2A4042</item>
+        <item name="colorControlHighlight">#336FC2B4</item>
+
+        <item name="android:statusBarColor">@color/background_charcoal_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/background_charcoal_dark</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Somalia.Activity</item>
+    </style>
+
+    <style name="Theme.SomaliaTouristGuide" parent="Base.Theme.SomaliaTouristGuide" />
+</resources>

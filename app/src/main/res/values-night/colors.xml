@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_ivory">#0F1A1C</color>
+    <color name="surface_sand">#1E3032</color>
+    <color name="surface_sand_light">#172628</color>
+    <color name="surface_card_light">#1B2D2F</color>
+    <color name="surface_muted">#172628</color>
+    <color name="surface_elevated">#203537</color>
+    <color name="divider_soft">#2A4042</color>
+    <color name="shimmer_base">#1E3032</color>
+    <color name="shimmer_highlight">#2A4042</color>
+
+    <color name="text_primary_light">#F8F6F0</color>
+    <color name="text_secondary_light">#B9C5C4</color>
+    <color name="text_tertiary_light">#889795</color>
+
+    <color name="accent_emerald">#6FC2B4</color>
+    <color name="primary_emerald">#176B63</color>
+    <color name="primary_emerald_dark">#07312F</color>
+    <color name="primary_emerald_light">#6FC2B4</color>
+    <color name="primary_emerald_container">#173A38</color>
+    <color name="accent_ocean">#73B7CF</color>
+    <color name="accent_ocean_dark">#4B97B2</color>
+    <color name="accent_ocean_light">#1C343D</color>
+    <color name="accent_gold">#D5BB8A</color>
+    <color name="accent_gold_light">#332B1D</color>
+    <color name="gold_soft">#D5BB8A</color>
+    <color name="nav_unselected">#879493</color>
+    <color name="status_verified_bg">#15362D</color>
+    <color name="status_safety_warning_bg">#3C211F</color>
+    <color name="status_needs_review_bg">#3A2E19</color>
+    <color name="status_unavailable_bg">#273234</color>
+    <color name="teal_tint_soft">#173A38</color>
+    <color name="ocean_tint_soft">#1C343D</color>
+</resources>
